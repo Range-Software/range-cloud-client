@@ -7,6 +7,7 @@ qt_add_executable(cloud-client
     src/cloud_auth_token_manager_widget.cpp
     src/cloud_file_quota_dialog.cpp
     src/cloud_group_add_dialog.cpp
+    src/cloud_ip_filter_dialog.cpp
     src/cloud_groups_tree.cpp
     src/cloud_processes_tree.cpp
     src/cloud_process_execute_dialog.cpp
@@ -30,6 +31,7 @@ qt_add_executable(cloud-client
     src/cloud_auth_token_manager_widget.h
     src/cloud_file_quota_dialog.h
     src/cloud_group_add_dialog.h
+    src/cloud_ip_filter_dialog.h
     src/cloud_groups_tree.h
     src/cloud_processes_tree.h
     src/cloud_process_execute_dialog.h
@@ -169,6 +171,7 @@ cloud_client_add_icon_resources(icons-cloud "/icons/cloud"
 )
 
 cloud_client_add_icon_resources(icons-session "/icons/session"
+        pixmaps/range-ip_filter.svg
         pixmaps/range-session_manager.svg
         pixmaps/range-statistics.svg
 )
@@ -177,5 +180,12 @@ qt_add_translations(cloud-client
     TS_FILES
         translations/en.ts
         translations/sk.ts
+        translations/uk.ts
+        translations/cs.ts
+        translations/de.ts
+        translations/it.ts
+        translations/fr.ts
+        translations/es.ts
+        translations/pl.ts
     RESOURCE_PREFIX /i18n/cloud-client
 )

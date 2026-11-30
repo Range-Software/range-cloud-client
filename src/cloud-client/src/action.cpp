@@ -17,6 +17,7 @@
 
 #include "application.h"
 #include "action.h"
+#include "cloud_ip_filter_dialog.h"
 #include "cloud_session_manager_dialog.h"
 #include "cloud_statistics_dialog.h"
 #include "main_window.h"
@@ -61,6 +62,7 @@ QString Action::getName(Type type)
         case ACTION_APPLICATION_QUIT:          return "application-quit";
         case ACTION_CLOUD_SESSION_MANAGER:     return "cloud-manager";
         case ACTION_CLOUD_STATISTICS:          return "cloud-statistics";
+        case ACTION_CLOUD_IP_FILTER:           return "cloud-ip_filter";
         default: return QString();
     }
 }
@@ -103,6 +105,7 @@ QList<RAction::Definition> Action::generateActionDefinitionList()
     Action::regDef(actionDef, ACTION_GROUP_APPLICATION, ACTION_APPLICATION_QUIT, tr("Quit"), "", "Q", ":/icons/application/pixmaps/range-quit.svg", static_cast<PointerToMemberTrigger>(&Action::onQuit), QAction::QuitRole);
     Action::regDef(actionDef, ACTION_GROUP_SESSION, ACTION_CLOUD_SESSION_MANAGER, tr("Session manager"), "", "Ctrl+M", ":/icons/session/pixmaps/range-session_manager.svg", static_cast<PointerToMemberTrigger>(&Action::onCloudSessionManager));
     Action::regDef(actionDef, ACTION_GROUP_SESSION, ACTION_CLOUD_STATISTICS, tr("Statistics"), "", "", ":/icons/session/pixmaps/range-statistics.svg", static_cast<PointerToMemberTrigger>(&Action::onCloudStatistics));
+    Action::regDef(actionDef, ACTION_GROUP_SESSION, ACTION_CLOUD_IP_FILTER, tr("IP filter"), "", "", ":/icons/session/pixmaps/range-ip_filter.svg", static_cast<PointerToMemberTrigger>(&Action::onCloudIpFilter));
 
     return actionDef;
 }
@@ -306,6 +309,14 @@ void Action::onCloudStatistics()
 {
     R_LOG_TRACE_IN;
     CloudStatisticsDialog dialog(Application::instance()->getMainWindow());
+    dialog.exec();
+    R_LOG_TRACE_OUT;
+}
+
+void Action::onCloudIpFilter()
+{
+    R_LOG_TRACE_IN;
+    CloudIpFilterDialog dialog(Application::instance()->getMainWindow());
     dialog.exec();
     R_LOG_TRACE_OUT;
 }

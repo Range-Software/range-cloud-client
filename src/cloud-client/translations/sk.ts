@@ -4,142 +4,147 @@
 <context>
     <name>Action</name>
     <message>
-        <location filename="../src/action.cpp" line="102"/>
-        <location filename="../src/action.cpp" line="153"/>
+        <location filename="../src/action.cpp" line="104"/>
+        <location filename="../src/action.cpp" line="156"/>
         <source>Help</source>
         <translation>Pomocník</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="94"/>
+        <location filename="../src/action.cpp" line="96"/>
         <source>Application settings</source>
         <translation>Nastavenia aplikácie</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="89"/>
+        <location filename="../src/action.cpp" line="91"/>
         <source>Certificates</source>
         <translation>Certifikáty</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="89"/>
+        <location filename="../src/action.cpp" line="91"/>
         <source>Open certificates folder in file browser.</source>
         <translation>Otvorí priečinok s certifikátmi v prehliadači súborov.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="90"/>
+        <location filename="../src/action.cpp" line="92"/>
         <source>Data</source>
         <translation>Dáta</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="90"/>
+        <location filename="../src/action.cpp" line="92"/>
         <source>Open data folder in file browser.</source>
         <translation>Otvorí dátový priečinok v prehliadači súborov.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="91"/>
+        <location filename="../src/action.cpp" line="93"/>
         <source>Logs</source>
         <translation>Záznamy</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="91"/>
+        <location filename="../src/action.cpp" line="93"/>
         <source>Open log folder in file browser.</source>
         <translation>Otvorí priečinok so záznamami v prehliadači súborov.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="92"/>
+        <location filename="../src/action.cpp" line="94"/>
         <source>Sessions</source>
         <translation>Relácie</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="92"/>
+        <location filename="../src/action.cpp" line="94"/>
         <source>Open session folder in file browser.</source>
         <translation>Otvorí priečinok s reláciami v prehliadači súborov.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="93"/>
+        <location filename="../src/action.cpp" line="95"/>
         <source>Temporary files</source>
         <translation>Dočasné súbory</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="93"/>
+        <location filename="../src/action.cpp" line="95"/>
         <source>Open temporary files folder in file browser.</source>
         <translation>Otvorí priečinok s dočasnými súbormi v prehliadači súborov.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="95"/>
+        <location filename="../src/action.cpp" line="97"/>
         <source>Ribbon layout</source>
         <translation>Rozloženie s pásom kariet</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="95"/>
+        <location filename="../src/action.cpp" line="97"/>
         <source>Show commands in a ribbon instead of menus and tool bars.</source>
         <translation>Zobraziť príkazy na páse kariet namiesto ponúk a panelov nástrojov.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="96"/>
+        <location filename="../src/action.cpp" line="98"/>
         <source>Compact ribbon</source>
         <translation>Kompaktný pás kariet</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="96"/>
+        <location filename="../src/action.cpp" line="98"/>
         <source>Show the ribbon in less vertical space, with smaller buttons and no group titles.</source>
         <translation>Zobraziť pás kariet s menšou výškou, menšími tlačidlami a bez názvov skupín.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="97"/>
+        <location filename="../src/action.cpp" line="99"/>
         <source>Check for update</source>
         <translation>Overiť aktualizáciu</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="98"/>
-        <location filename="../src/action.cpp" line="235"/>
+        <location filename="../src/action.cpp" line="100"/>
+        <location filename="../src/action.cpp" line="238"/>
         <source>About</source>
         <translation>O aplikácii</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="99"/>
-        <location filename="../src/action.cpp" line="250"/>
+        <location filename="../src/action.cpp" line="101"/>
+        <location filename="../src/action.cpp" line="253"/>
         <source>About Qt</source>
         <translation>O knižnici Qt</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="100"/>
-        <location filename="../src/action.cpp" line="269"/>
+        <location filename="../src/action.cpp" line="102"/>
+        <location filename="../src/action.cpp" line="272"/>
         <source>License</source>
         <translation>Licencia</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="101"/>
+        <location filename="../src/action.cpp" line="103"/>
         <source>Release notes</source>
         <translation>Poznámky k vydaniu</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="103"/>
+        <location filename="../src/action.cpp" line="105"/>
         <source>Quit</source>
         <translation>Skončiť</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="104"/>
+        <location filename="../src/action.cpp" line="106"/>
         <source>Session manager</source>
         <translation>Správca relácií</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="105"/>
+        <location filename="../src/action.cpp" line="107"/>
         <source>Statistics</source>
         <translation>Štatistika</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="139"/>
-        <location filename="../src/action.cpp" line="140"/>
+        <location filename="../src/action.cpp" line="108"/>
+        <source>IP filter</source>
+        <translation>Filter IP adries</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="142"/>
+        <location filename="../src/action.cpp" line="143"/>
         <source>Failed to open folder</source>
         <translation>Nepodarilo sa otvoriť priečinok</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="150"/>
+        <location filename="../src/action.cpp" line="153"/>
         <source>General</source>
         <translation>Všeobecné</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="151"/>
+        <location filename="../src/action.cpp" line="154"/>
         <source>Tutorials</source>
         <translation>Návody</translation>
     </message>
@@ -491,6 +496,145 @@
         <location filename="../src/cloud_groups_tree.cpp" line="186"/>
         <source>Removing user group failed</source>
         <translation>Odstránienie užívateľskej skupiny zlyhalo</translation>
+    </message>
+</context>
+<context>
+    <name>CloudIpFilterDialog</name>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="31"/>
+        <source>Cloud IP filter</source>
+        <translation>Filter IP adries Cloudu</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="36"/>
+        <source>Connections to Cloud are filtered by IP address of the client. A whitelisted address is always allowed and a blacklisted one is always blocked. Any other address is handled according to the mode.</source>
+        <translation>Pripojenia ku Cloudu sa filtrujú podľa IP adresy klienta. Adresa z bielej listiny je vždy povolená a adresa z čiernej listiny je vždy zablokovaná. O každej inej adrese rozhoduje režim.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="46"/>
+        <source>Allow all addresses except blacklisted ones</source>
+        <translation>Povoliť všetky adresy okrem adries z čiernej listiny</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="47"/>
+        <source>Allow whitelisted addresses only</source>
+        <translation>Povoliť iba adresy z bielej listiny</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="48"/>
+        <source>Mode</source>
+        <translation>Režim</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="53"/>
+        <source>One IP address or subnet per line, for example:</source>
+        <translation>Jedna IP adresa alebo podsieť na riadok, napríklad:</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="55"/>
+        <source>Whitelist - always allowed</source>
+        <translation>Biela listina - vždy povolené</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="63"/>
+        <source>Blacklist - always blocked</source>
+        <translation>Čierna listina - vždy zablokované</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="78"/>
+        <source>Refresh</source>
+        <translation>Obnoviť</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="81"/>
+        <source>Close</source>
+        <translation>Zatvoriť</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="84"/>
+        <source>Apply</source>
+        <translation>Použiť</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="124"/>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="141"/>
+        <source>Cloud transfer failed</source>
+        <translation>Prenos z Cloudu zlyhal</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="124"/>
+        <source>Failed to request IP filter rules from Cloud.</source>
+        <translation>Nepodarilo sa vyžiadať pravidlá filtra IP adries z Cloudu.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="141"/>
+        <source>Failed to update IP filter rules in Cloud.</source>
+        <translation>Nepodarilo sa aktualizovať pravidlá filtra IP adries v Cloude.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="210"/>
+        <source>Discard changes?</source>
+        <translation>Zahodiť zmeny?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="211"/>
+        <source>IP filter rules were changed but not applied. Discard the changes?</source>
+        <translation>Pravidlá filtra IP adries boli zmenené, ale neboli použité. Zahodiť zmeny?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="230"/>
+        <source>Loading IP filter rules from Cloud...</source>
+        <translation>Načítavajú sa pravidlá filtra IP adries z Cloudu...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="231"/>
+        <source>IP filter rules could not be loaded from Cloud. Rules can be changed only after they are loaded.</source>
+        <translation>Pravidlá filtra IP adries sa nepodarilo načítať z Cloudu. Pravidlá je možné meniť až po ich načítaní.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="236"/>
+        <source>Whitelist</source>
+        <translation>Biela listina</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="237"/>
+        <source>Blacklist</source>
+        <translation>Čierna listina</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="250"/>
+        <source>%1: &quot;%2&quot; is not a valid IP address or subnet.</source>
+        <translation>%1: &quot;%2&quot; nie je platná IP adresa ani podsieť.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="266"/>
+        <source>Whitelist is empty, these rules would block every client.</source>
+        <translation>Biela listina je prázdna, tieto pravidlá by zablokovali všetkých klientov.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="270"/>
+        <source>Only whitelisted addresses can connect to Cloud. Clients on the Cloud server, such as cloud-tool, connect from 127.0.0.1 or ::1.</source>
+        <translation>Ku Cloudu sa môžu pripojiť iba adresy z bielej listiny. Klienti na serveri Cloudu, napríklad cloud-tool, sa pripájajú z adresy 127.0.0.1 alebo ::1.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="319"/>
+        <source>Only whitelisted addresses will be able to connect to Cloud. Every other client will be refused, including cloud-tool and scripts on the Cloud server unless 127.0.0.1 or ::1 is whitelisted.</source>
+        <translation>Ku Cloudu sa budú môcť pripojiť iba adresy z bielej listiny. Každý iný klient bude odmietnutý, vrátane cloud-tool a skriptov na serveri Cloudu, ak nie je na bielej listine 127.0.0.1 alebo ::1.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="312"/>
+        <source>Invalid IP filter rules</source>
+        <translation>Neplatné pravidlá filtra IP adries</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="321"/>
+        <source>Apply the IP filter rules?</source>
+        <translation>Použiť pravidlá filtra IP adries?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_ip_filter_dialog.cpp" line="322"/>
+        <source>Apply IP filter rules?</source>
+        <translation>Použiť pravidlá filtra IP adries?</translation>
     </message>
 </context>
 <context>
@@ -919,38 +1063,38 @@
 <context>
     <name>MainWindow</name>
     <message>
-        <location filename="../src/main_window.cpp" line="60"/>
+        <location filename="../src/main_window.cpp" line="63"/>
         <source>Client tool</source>
         <translation>Klientský nástroj</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="202"/>
+        <location filename="../src/main_window.cpp" line="200"/>
         <location filename="../src/main_window.cpp" line="350"/>
-        <location filename="../src/main_window.cpp" line="376"/>
+        <location filename="../src/main_window.cpp" line="377"/>
         <source>Application</source>
         <translation>Aplikácia</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="204"/>
-        <location filename="../src/main_window.cpp" line="378"/>
+        <location filename="../src/main_window.cpp" line="202"/>
+        <location filename="../src/main_window.cpp" line="379"/>
         <source>Folders</source>
         <translation>Priečinky</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="226"/>
+        <location filename="../src/main_window.cpp" line="224"/>
         <location filename="../src/main_window.cpp" line="360"/>
         <location filename="../src/main_window.cpp" line="362"/>
         <source>Session</source>
         <translation>Relácia</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="237"/>
+        <location filename="../src/main_window.cpp" line="236"/>
         <location filename="../src/main_window.cpp" line="355"/>
         <source>Help</source>
         <translation>Pomocník</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="286"/>
+        <location filename="../src/main_window.cpp" line="285"/>
         <source>Session toolbar</source>
         <translation>Panel nástrojov relácie</translation>
     </message>
@@ -965,22 +1109,22 @@
         <translation>Správca</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="369"/>
+        <location filename="../src/main_window.cpp" line="370"/>
         <source>Select active session</source>
         <translation>Vybrať aktívnu reláciu</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="385"/>
+        <location filename="../src/main_window.cpp" line="386"/>
         <source>Software</source>
         <translation>Softvér</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="386"/>
+        <location filename="../src/main_window.cpp" line="387"/>
         <source>Update</source>
         <translation>Aktualizácia</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="398"/>
+        <location filename="../src/main_window.cpp" line="399"/>
         <source>No session</source>
         <translation>Žiadna relácia</translation>
     </message>
@@ -988,32 +1132,32 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/action.cpp" line="33"/>
+        <location filename="../src/action.cpp" line="34"/>
         <source>Application</source>
         <translation>Aplikácia</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="34"/>
+        <location filename="../src/action.cpp" line="35"/>
         <source>Session</source>
         <translation>Relácia</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="35"/>
+        <location filename="../src/action.cpp" line="36"/>
         <source>View</source>
         <translation>Zobraziť</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="36"/>
+        <location filename="../src/action.cpp" line="37"/>
         <source>Edit</source>
         <translation>Upraviť</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="37"/>
+        <location filename="../src/action.cpp" line="38"/>
         <source>Debug</source>
         <translation>Ladiť</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="38"/>
+        <location filename="../src/action.cpp" line="39"/>
         <source>Cloud</source>
         <translation></translation>
     </message>

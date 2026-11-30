@@ -20,6 +20,8 @@
   browser of the operating system (Finder on macOS, File Explorer on Windows, the
   file manager on Linux). Help pages of the new actions in English and Slovak
 - The privacy policy is installed with the application next to the license
+- The application settings no longer show the "AI services" group, because
+  Cloud Client offers no AI services, and no AI agent settings file is written
 - On macOS the private key and the certificate signing request are generated with
   the Apple Security framework instead of the `openssl` tool, and so is the text
   shown by the private key view. The `openssl` tool is no longer bundled with the
@@ -47,6 +49,14 @@
 - Tool bars are reorganized into "Session" and "Application" tool bars, each of
   which can be moved or hidden on its own. "Quit" and "About" are no longer on a
   tool bar. The new arrangement is applied once to existing installations
+- New **Session > IP filter** shows and changes the IP filter of the Cloud: the
+  mode (*Allow all addresses except blacklisted ones* or *Allow whitelisted
+  addresses only*), the whitelist and the blacklist of addresses and subnets.
+  Entries are checked before they are applied, rules can be changed only after
+  they were loaded from the Cloud, and the whitelist-only mode asks for
+  confirmation and cannot be applied with an empty whitelist, so that a change
+  does not lock other clients out unintentionally. The Cloud itself refuses
+  rules which would block this client. Help pages in English and Slovak
 
 ### Store builds
 

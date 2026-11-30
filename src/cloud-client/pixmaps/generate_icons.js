@@ -136,6 +136,7 @@ I.upload_update = withBadge(G.tray() + arrow(10.5, 14.5, 10.5, 3.5, C.blue), 'up
 // Session
 I.session_manager = withBadge(G.session(), 'cloud');
 I.statistics = G.axes() + rect(7, 12, 3, 6, 0.6, C.blue, C.blueL) + rect(12, 6.5, 3, 11.5, 0.6, C.blue, C.blueL) + rect(17, 10, 3, 8, 0.6, C.blue, C.blueL);
+I.ip_filter = P('M3.75 4.75h16.5l-6.5 7.75v5.5l-3.5 2v-7.5z', C.blue, C.blueL) + P('M6.5 8h11', C.blue, 'none', thin);
 
 return I;
 }
