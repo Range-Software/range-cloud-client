@@ -984,10 +984,6 @@
         <source>No session</source>
         <translation>Žiadna relácia</translation>
     </message>
-    <message>
-        <source>Main toolbar</source>
-        <translation type="vanished">Hlavný panel nástrojov</translation>
-    </message>
 </context>
 <context>
     <name>QObject</name>

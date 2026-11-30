@@ -35,6 +35,15 @@ if(RANGE_BUILD_TESTS)
     enable_testing()
 endif()
 
+# Native key tool (macOS only, default ON). Keys and certificate signing requests
+# are generated with the Apple Security framework, so the openssl tool is not
+# bundled, only the OpenSSL libraries used for TLS. OFF keeps using and bundling
+# the openssl tool. Declared here, before range-cloud-lib is added, because both
+# range-cloud-lib (which sources it compiles) and the bundle deployment below
+# (whether the openssl tool is embedded) depend on it; the option() of the same
+# name in range-cloud-lib then takes this value. Ignored on other platforms.
+option(RANGE_NATIVE_KEY_TOOL "Generate keys and CSRs with Security framework on macOS instead of the openssl tool" ON)
+
 # Store builds (opt-in). Configure with -DRANGE_STORE_BUILD=ON to produce a
 # submission ready artifact: a sandboxed, App Store signed .pkg on macOS and an
 # MSIX package on Windows. Both stores forbid an application from installing

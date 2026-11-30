@@ -31,8 +31,11 @@
 #include "central_widget.h"
 #include "cloud_session_combo_box.h"
 
-//! Version of tool bar arrangement. Increase it when tool bars change, to place them anew for existing users.
-static constexpr int toolBarsVersion = 2;
+//! Version of tool bar arrangement, stored inside the saved window state.
+//! Increase it when tool bars are added, removed, renamed or regrouped: a state saved with
+//! another version is not restored, so existing users get the tool bars placed anew.
+//! Releases up to 1.0.5 saved the state with version 0.
+static constexpr int toolBarsVersion = 1;
 
 MainWindow::MainWindow(RCloudSessionManager *cloudSession,
                        RApplicationSettings *applicationSettings,
@@ -86,14 +89,9 @@ MainWindow::MainWindow(RCloudSessionManager *cloudSession,
     this->setCentralWidget(centralWidget);
 
     this->restoreGeometry(this->applicationSettings->value("mainWindow/geometry").toByteArray());
-    this->restoreState(this->applicationSettings->value("mainWindow/windowState").toByteArray());
-
-    // Stored state knows only tool bars of the time it was saved.
-    if (this->applicationSettings->value("mainWindow/toolBarsVersion",1).toInt() != toolBarsVersion)
-    {
-        this->placeToolBars();
-        this->applicationSettings->setValue("mainWindow/toolBarsVersion",toolBarsVersion);
-    }
+    // Stored state knows only tool bars of the time it was saved. One saved with another version
+    // is rejected as a whole and tool bars stay where createToolBars() placed them.
+    this->restoreState(this->applicationSettings->value("mainWindow/windowState").toByteArray(),toolBarsVersion);
 
     // Must follow restoring of the state, which brings back visibility of tool bars.
     const bool ribbonLayout = this->applicationSettings->value("mainWindow/ribbonLayout",false).toBool();
@@ -453,7 +451,7 @@ void MainWindow::writeSettings() const
     R_LOG_TRACE_IN;
     // Main window
     this->applicationSettings->setValue("mainWindow/geometry", this->saveGeometry());
-    this->applicationSettings->setValue("mainWindow/windowState", this->saveState());
+    this->applicationSettings->setValue("mainWindow/windowState", this->saveState(toolBarsVersion));
     this->applicationSettings->setValue("mainWindow/ribbonCollapsed", this->ribbonBar->isCollapsed());
     this->applicationSettings->setValue("mainWindow/ribbonPage", this->ribbonBar->getCurrentPage());
 
