@@ -3,10 +3,10 @@
 // transparent margin reserved for the system shadow), which makes it look too
 // small next to other Windows icons. This script derives a Windows variant that
 // fills the whole canvas with a smaller Fluent-like corner radius, and renders it
-// into range-cloud-client.ico. range-cloud-client.svg and range-cloud-client.icns
-// are left untouched and keep being used on macOS.
+// into range-cloud-client.ico and the MSIX assets in ./msix. range-cloud-client.svg
+// and range-cloud-client.icns are left untouched and keep being used on macOS.
 // Sizes of 32 px and below get a slightly larger cloud so it stays readable.
-// Rendering uses headless Microsoft Edge (or Chrome), so it runs on Windows.
+// Rendering uses headless Microsoft Edge or Google Chrome (Windows or macOS).
 // Usage: node generate_app_icons.js
 const fs = require('fs');
 const os = require('os');
@@ -53,14 +53,36 @@ const SVG_LARGE = windowsSvg({ cloudScale: 1 });
 const SVG_SMALL = windowsSvg({ cloudScale: 1.12 });
 const SMALL_LIMIT = 32;
 
+// Every raster output: [file, canvas size, icon size inside the canvas, vertical offset,
+// canvas height when it differs from the width].
 const ICO_SIZES = [16, 20, 24, 32, 40, 48, 64, 96, 128, 256];
-const jobs = ICO_SIZES.map(s => ({ key: `ico-${s}`, size: s }));
+const MSIX = [];
+for (const s of [16, 24, 32, 48, 256]) {
+  MSIX.push([`Square44x44Logo.targetsize-${s}.png`, s, s, 0]);
+  // Unplated variants keep the taskbar and Start from drawing the icon on an accent plate.
+  MSIX.push([`Square44x44Logo.targetsize-${s}_altform-unplated.png`, s, s, 0]);
+}
+MSIX.push(['Square44x44Logo.png', 44, 44, 0]);
+MSIX.push(['StoreLogo.png', 50, 50, 0]);
+// Tiles keep the icon smaller and slightly raised to leave room for the tile name.
+MSIX.push(['Square71x71Logo.png', 71, 50, 0]);
+MSIX.push(['Square150x150Logo.png', 150, 88, -8]);
+MSIX.push(['Square310x310Logo.png', 310, 180, -18]);
+// Required by the manifest whenever the large tile is declared.
+MSIX.push(['Wide310x150Logo.png', 310, 88, -8, 150]);
+
+const jobs = [
+  ...ICO_SIZES.map(s => ({ key: `ico-${s}`, canvas: s, height: s, size: s, dy: 0 })),
+  ...MSIX.map(([file, canvas, size, dy, height = canvas]) => ({ key: file, canvas, height, size, dy })),
+];
 
 function findBrowser() {
   const candidates = [
     'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
     'C:/Program Files/Microsoft/Edge/Application/msedge.exe',
     'C:/Program Files/Google/Chrome/Application/chrome.exe',
+    '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge',
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
   ];
   const found = candidates.find(p => fs.existsSync(p));
   if (!found) throw new Error('Microsoft Edge or Google Chrome is required to render the icons');
@@ -79,8 +101,10 @@ const load = src => new Promise((ok, fail) => { const i = new Image(); i.onload 
   const out = {};
   for (const j of jobs) {
     const c = document.createElement('canvas');
-    c.width = c.height = j.size;
-    c.getContext('2d').drawImage(j.size <= ${SMALL_LIMIT} ? images.small : images.large, 0, 0, j.size, j.size);
+    c.width = j.canvas;
+    c.height = j.height;
+    const x = (j.canvas - j.size) / 2, y = (j.height - j.size) / 2 + j.dy;
+    c.getContext('2d').drawImage(j.size <= ${SMALL_LIMIT} ? images.small : images.large, x, y, j.size, j.size);
     out[j.key] = c.toDataURL('image/png').split(',')[1];
   }
   document.getElementById('out').textContent = JSON.stringify(out);
@@ -92,7 +116,7 @@ const load = src => new Promise((ok, fail) => { const i = new Image(); i.onload 
   try {
     const dom = execFileSync(findBrowser(), [
       '--headless=new', '--disable-gpu', '--no-first-run', `--user-data-dir=${path.join(tmp, 'profile')}`,
-      '--virtual-time-budget=10000', '--dump-dom', 'file:///' + page.replace(/\\/g, '/'),
+      '--virtual-time-budget=10000', '--dump-dom', 'file:///' + page.split(path.sep).join('/').replace(/^\//, ''),
     ], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
     const m = dom.match(/<pre id="out">(.+?)<\/pre>/s);
     if (!m) throw new Error('Browser did not produce the icon images');
@@ -129,4 +153,6 @@ function buildIco(entries) {
 fs.writeFileSync(path.join(OUT, 'range-cloud-client-windows.svg'), SVG_LARGE);
 const images = render();
 fs.writeFileSync(path.join(OUT, 'range-cloud-client.ico'), buildIco(ICO_SIZES.map(s => [s, images[`ico-${s}`]])));
-console.log(`Wrote range-cloud-client-windows.svg and range-cloud-client.ico (${ICO_SIZES.length} sizes)`);
+fs.mkdirSync(path.join(OUT, 'msix'), { recursive: true });
+for (const [file] of MSIX) fs.writeFileSync(path.join(OUT, 'msix', file), images[file]);
+console.log(`Wrote range-cloud-client-windows.svg, range-cloud-client.ico (${ICO_SIZES.length} sizes) and ${MSIX.length} MSIX assets`);

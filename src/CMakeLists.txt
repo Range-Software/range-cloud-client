@@ -75,7 +75,7 @@ set(MACOS_PROVISION_PROFILE "" CACHE FILEPATH
     "Mac App Store provisioning profile embedded into the bundle")
 
 # --- Microsoft Store ---------------------------------------------------------
-set(MSIX_IDENTITY_NAME "RangeSoftware.RangeCloudCLient" CACHE STRING
+set(MSIX_IDENTITY_NAME "RangeSoftware.RangeCloudClient" CACHE STRING
     "MSIX Identity/Name; must match the name reserved in Partner Center")
 set(MSIX_PUBLISHER "CN=Range Software" CACHE STRING
     "MSIX Identity/Publisher; must match the publisher ID shown in Partner Center")
@@ -220,6 +220,8 @@ if(WIN32)
         $<TARGET_FILE:${PROJECT_TARGET_NAME}>
         --dir ${_qt_deploy_dir}
         --force-openssl
+        # Nothing renders through RHI - the Direct3D 12 shader compiler is not needed.
+        --no-system-dxc-compiler
     )
 
     add_custom_target(deploy-qt ALL
@@ -348,6 +350,10 @@ elseif(APPLE)
         add_custom_target(codesign ALL
             COMMAND /bin/echo "Signing with: ${CODESIGN_ID}"
             COMMAND /bin/chmod -R u+w "${APP_DIR_NEW}"
+            # Files copied from Finder or taken as screenshots carry extended
+            # attributes (e.g. com.apple.FinderInfo) that codesign rejects as
+            # "detritus"; strip them from the whole bundle before signing.
+            COMMAND /usr/bin/xattr -cr "${APP_DIR_NEW}"
             COMMAND /usr/bin/codesign -vvv --deep --strict --force --options runtime --timestamp --sign "${CODESIGN_ID}" "${APP_DIR_NEW}"
             DEPENDS gen-dsstore
             COMMENT "Codesign"

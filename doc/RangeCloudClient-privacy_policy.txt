@@ -1,0 +1,206 @@
+Range Cloud Client Privacy Policy
+Effective date: 2026-11-30
+
+--------------------------------------------------
+Tomáš Šoltys, Range Software
+Ke Zlatkovu 597, 25070 Odolena Voda, Czech Republic
+tomas.soltys@range-software.com
+https://www.range-software.com
+--------------------------------------------------
+
+PRIVACY POLICY SECTIONS:
+
+  1. INTRODUCTION
+  2. SUMMARY
+  3. INFORMATION STORED ON YOUR DEVICE
+  4. INFORMATION SENT OVER THE NETWORK
+  5. HOW WE USE INFORMATION
+  6. SHARING
+  7. RETENTION, SECURITY AND TRANSFERS
+  8. YOUR CHOICES AND RIGHTS
+  9. CHANGES AND CONTACT
+
+
+--------------------------------------------------
+1. INTRODUCTION
+--------------------------------------------------
+
+Range Cloud Client is a desktop application for using and administering Range Cloud servers, published by Tomáš Šoltys, Range Software ("we", "us"), Ke Zlatkovu 597, 25070 Odolena Voda, Czech Republic. We are the controller of any personal data described in this policy that we receive.
+
+This policy applies to the Range Cloud Client application, including the versions distributed through the Apple App Store and the Microsoft Store, and to the Range Cloud servers operated by Range Software (range-software.com) that the application connects to.
+
+The application can also connect to Range Cloud servers operated by someone else, such as your employer or another organization. For those servers, the organization running the server decides how the data it receives is used, and its own privacy policy applies. We have no access to data sent to servers we do not operate.
+
+
+--------------------------------------------------
+2. SUMMARY
+--------------------------------------------------
+
+Range Cloud Client sends data only to the Range Cloud servers you configure, and to Range Software when you choose to send usage information or a crash report. We do not sell personal data, we do not show ads, and the application contains no third-party analytics or tracking.
+
+Usage information
+  What leaves your device: application log of the previous session
+  Sent to: Range Software
+  When: at start-up, only if "Send usage information" is enabled
+
+Crash report
+  What leaves your device: application log of the crashed session and your optional comment
+  Sent to: Range Software
+  When: only when you click "Send crash report"
+
+Range Cloud sessions
+  What leaves your device: your certificate request details, the files you upload, and the administration changes you make
+  Sent to: the operator of the Range Cloud server of the session (Range Software or another organization)
+  When: only when you connect a session and use its functions
+
+Range Cloud Client has no AI features: it contains neither an AI chat nor a Cloud AI query, and it sends no data to any AI provider.
+
+The application remains usable for every server you connect to without usage information or crash reports.
+
+
+--------------------------------------------------
+3. INFORMATION STORED ON YOUR DEVICE
+--------------------------------------------------
+
+The application stores the following only on your device, in your user profile or in the folders you choose. We have no access to it.
+
+  - Sessions: names, server addresses and ports, timeouts and verification settings of the Range Cloud sessions you create.
+  - Keys and certificates: your private keys, certificate signing requests, client certificates, host certificates and auth tokens used to connect to Range Cloud servers.
+  - Settings: preferences, window layout, proxy settings, your name, e-mail address and territory if you enter them, and your choice for usage information.
+  - Downloaded files: files you download from Range Cloud, saved where you choose.
+  - Log files: technical records of what the application did, such as start-up steps, server addresses, file paths, warnings and errors. Logs are rotated and older logs are overwritten.
+
+You can delete this information at any time by removing your files, uninstalling the application and deleting its data folder in your user profile.
+
+
+--------------------------------------------------
+4. INFORMATION SENT OVER THE NETWORK
+--------------------------------------------------
+
+All connections to Range Cloud servers are encrypted with TLS and authenticated with client certificates or auth tokens. If you configure a proxy, traffic passes through it.
+
+4.1 Usage information
+
+When "Send usage information" is enabled, the application sends the log file of the previous session to Range Software at start-up. You choose this on the first-run screen and can change it at any time in the application settings. In the Apple App Store and Microsoft Store versions it is off until you turn it on. Logs describe how the software ran (actions, timings, warnings, errors, version, operating system). They do not contain the contents of your files, but they can contain server addresses, user and group names, and file and folder paths, which may include your computer user name.
+
+4.2 Crash reports
+
+If the application ended unexpectedly, the next start shows the log from the crashed session. You can review it, add a comment and decide whether to send it. Nothing is sent unless you click "Send crash report".
+
+4.3 Range Cloud sessions
+
+When you connect a session, the application exchanges data with the server of that session. Depending on what you do and on your rights on the server, this includes:
+
+  - the details you put in your certificate signing request (common name, which is usually your e-mail address, and optionally country, state, location, organization and organization unit);
+  - files you upload, with their names, sizes, versions, tags and access rights;
+  - administration changes, if your account has the rights to make them: user and group names, group membership, auth tokens, file quotas, IP filter rules, and processes you start on the server;
+  - technical connection data such as IP address and request times, which the server needs to run the service and keep it secure.
+
+Administrators see the user names, which are usually e-mail addresses, of the other users of their server. Handle them according to the rules of the organization running the server.
+
+4.4 No AI services
+
+Unlike some other Range Software applications, Range Cloud Client offers no AI chat and no Cloud AI query. It does not ask for an AI provider or API key, and it never sends your data, files or questions to an AI service.
+
+4.5 Software updates
+
+The Apple App Store and Microsoft Store versions do not check for or download updates themselves. Updates are delivered by the store. Versions downloaded from our website may check range-software.com for new releases; this sends a list request and no personal data.
+
+
+--------------------------------------------------
+5. HOW WE USE INFORMATION
+--------------------------------------------------
+
+We use the information we receive only for the purposes below. We do not use it for advertising or profiling, we do not use your files to train AI models, and we make no automated decisions with legal or similar effects on you.
+
+Fix bugs and improve the software
+  Information: usage logs, crash reports and comments
+  Legal basis (GDPR): your consent, which you can withdraw in settings
+
+Provide Range Cloud on servers operated by Range Software
+  Information: account, certificate, files, administration data, connection data
+  Legal basis (GDPR): performance of a contract with you
+
+Keep services secure and prevent abuse
+  Information: connection data and server logs
+  Legal basis (GDPR): our legitimate interest in running a secure service
+
+Reply to you when you contact us
+  Information: your email and message
+  Legal basis (GDPR): our legitimate interest in answering you
+
+Meet legal obligations
+  Information: any of the above, as required
+  Legal basis (GDPR): legal obligation
+
+
+--------------------------------------------------
+6. SHARING
+--------------------------------------------------
+
+We do not sell or rent personal data and do not share it for advertising. We share it only in these cases:
+
+  - Hosting providers that run our servers on our behalf, under contracts that limit use to providing the service.
+  - Other Range Cloud users, only for files whose access rights you set to share with them, and administrators of the server, who can see user names and file information.
+  - Authorities, when the law requires it, or to protect our rights, our users or the public.
+  - A successor, if the Range Cloud business is transferred. This policy would continue to apply to your information.
+
+Data you send to a Range Cloud server operated by someone else goes directly to that operator and is not shared with us.
+
+When you install from the Apple App Store, Apple processes purchase and installation data under the Apple Privacy Policy (https://www.apple.com/legal/privacy/). When you install from the Microsoft Store, Microsoft processes it under the Microsoft Privacy Statement (https://privacy.microsoft.com/privacystatement). We do not receive your Apple or Microsoft account details through the application.
+
+
+--------------------------------------------------
+7. RETENTION, SECURITY AND TRANSFERS
+--------------------------------------------------
+
+Retention
+We keep usage logs and crash reports for up to 24 months, then delete them. We keep Range Cloud account data and files while your account is active and delete them within 90 days after you close the account or ask us to delete it. We may keep limited records longer where the law requires it.
+
+Security
+Connections to our servers use TLS with client certificates. Access to stored data is limited to people who need it to run the service. No method of transfer or storage is completely secure, but we work to protect your information and will notify you and the authorities of a breach where the law requires.
+
+Where data is processed
+Range Software is based in the Czech Republic, in the European Union, and processes the data it receives there. Where data leaves the European Economic Area, we rely on adequacy decisions or the European Commission's Standard Contractual Clauses.
+
+Children
+Range Cloud Client is not directed at children under 16, and we do not knowingly collect their personal data. If you believe a child has given us personal data, contact us and we will delete it.
+
+
+--------------------------------------------------
+8. YOUR CHOICES AND RIGHTS
+--------------------------------------------------
+
+In the application:
+
+  - Turn usage information on or off in the application settings ("Send usage information").
+  - Review each crash report before sending it, or close the dialog to send nothing.
+  - Connect only to the servers you choose, and remove sessions, keys and certificates you no longer need.
+  - Delete your files from Range Cloud from the application at any time.
+
+Under data protection law (including the EU and UK GDPR and US state laws such as the CCPA), you can ask us to:
+
+  - give you access to, or a copy of, your personal data;
+  - correct inaccurate data;
+  - delete your data or close your Range Cloud account;
+  - restrict or object to processing;
+  - send your data to you or another provider in a portable format;
+  - withdraw consent at any time, without affecting earlier processing.
+
+Email us at the address below. We answer within 30 days and may need to confirm your identity first. We will not treat you differently for using these rights. You can also complain to a data protection authority. In the Czech Republic, that is the Office for Personal Data Protection (ÚOOÚ), https://uoou.gov.cz.
+
+For data on a Range Cloud server operated by someone else, contact that organization.
+
+
+--------------------------------------------------
+9. CHANGES AND CONTACT
+--------------------------------------------------
+
+We may update this policy when the application or the law changes. We will post the new version at the same address with a new effective date. For significant changes, we will also tell you in the application or by email before they take effect.
+
+For questions or requests about privacy, contact:
+
+Tomáš Šoltys, Range Software
+Ke Zlatkovu 597, 25070 Odolena Voda, Czech Republic
+Email: tomas.soltys@range-software.com
+Website: https://www.range-software.com
