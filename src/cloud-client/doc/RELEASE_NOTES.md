@@ -106,10 +106,10 @@
 ### Submodules
 
 - range-ai-lib @ v1.2.0
-- range-base-lib @ v1.2.1
-- range-build-tools @ v1.1.1
-- range-cloud-lib @ v1.3.0
-- range-gui-lib @ v1.3.1
+- range-base-lib @ v1.2.2
+- range-build-tools @ v1.2.0
+- range-cloud-lib @ v1.4.0
+- range-gui-lib @ v1.4.0
 
 ---
 
