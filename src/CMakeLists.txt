@@ -36,9 +36,9 @@ if(RANGE_BUILD_TESTS)
 endif()
 
 # Native key tool (macOS only, default ON). Keys and certificate signing requests
-# are generated with the Apple Security framework, so the openssl tool is not
-# bundled, only the OpenSSL libraries used for TLS. OFF keeps using and bundling
-# the openssl tool. Declared here, before range-cloud-lib is added, because both
+# are generated with the Apple Security framework and Qt uses its native Apple
+# TLS backend, so neither the openssl tool nor the OpenSSL libraries are bundled.
+# OFF keeps using and bundling the openssl tool with its libraries. Declared here, before range-cloud-lib is added, because both
 # range-cloud-lib (which sources it compiles) and the bundle deployment below
 # (whether the openssl tool is embedded) depend on it; the option() of the same
 # name in range-cloud-lib then takes this value. Ignored on other platforms.
@@ -233,17 +233,19 @@ if(WIN32)
 elseif(APPLE)
     # Create custom .DS_Store on MacOS ----------------------------------------
     set(APP_DIR_OLD "$<TARGET_BUNDLE_DIR:${PROJECT_TARGET_NAME}>")
-    set(APP_DIR_TMP "${CMAKE_BINARY_DIR}/${PROJECT_TARGET_NAME}/${PROJECT_SHORT_REL_NAME}_tmp.app")
     set(APP_DIR_NEW "${CMAKE_BINARY_DIR}/${PROJECT_TARGET_NAME}/${PROJECT_SHORT_REL_NAME}.app")
     set(DSSTORE_FILE "${CMAKE_BINARY_DIR}/${PROJECT_TARGET_NAME}.dsstore")
 
+    # The bundle is copied, not renamed: CMake writes Info.plist and PkgInfo
+    # into the original bundle at configure time only, so once it is moved away
+    # the next build relinks a bundle without them, which macdeployqt and
+    # codesign reject. A fresh copy also keeps macdeployqt from running twice
+    # on the same bundle.
     add_custom_target(app-rename ALL
-        COMMAND ${CMAKE_COMMAND} -E rm -rf ${APP_DIR_TMP}
-        COMMAND ${CMAKE_COMMAND} -E rename ${APP_DIR_OLD} ${APP_DIR_TMP}
         COMMAND ${CMAKE_COMMAND} -E rm -rf ${APP_DIR_NEW}
-        COMMAND ${CMAKE_COMMAND} -E rename ${APP_DIR_TMP} ${APP_DIR_NEW}
+        COMMAND ${CMAKE_COMMAND} -E copy_directory ${APP_DIR_OLD} ${APP_DIR_NEW}
         DEPENDS cloud-client
-        COMMENT "Renaming ${APP_DIR_OLD} bundle to ${APP_DIR_NEW}"
+        COMMENT "Copying ${APP_DIR_OLD} bundle to ${APP_DIR_NEW}"
         VERBATIM
     )
 
@@ -307,22 +309,14 @@ elseif(APPLE)
     endif()
 
     # Put openssl tool into Contents/MacOS on macOS ---------------------------
-    if (OPENSSL_ROOT)
-        # The openssl tool is not needed when keys and CSRs are generated with Security framework,
-        # the libraries are still used by the Qt TLS backend
-        set(_openssl_tool_cmds "")
-        if (NOT RANGE_NATIVE_KEY_TOOL)
-            set(_openssl_tool_cmds
-                COMMAND ${CMAKE_COMMAND} -E copy ${OPENSSL_ROOT}/bin/openssl ${APP_DIR_NEW}/Contents/MacOS/
-                # Fix openssl binary references and add rpath
-                COMMAND install_name_tool -change ${OPENSSL_ROOT_REAL}/lib/libssl.3.dylib @rpath/libssl.3.dylib ${APP_DIR_NEW}/Contents/MacOS/openssl
-                COMMAND install_name_tool -change ${OPENSSL_ROOT_REAL}/lib/libcrypto.3.dylib @rpath/libcrypto.3.dylib ${APP_DIR_NEW}/Contents/MacOS/openssl
-                COMMAND install_name_tool -add_rpath @executable_path/../Frameworks ${APP_DIR_NEW}/Contents/MacOS/openssl
-            )
-        endif()
-
-        # This copies the already-built openssl libraries (and tool) into the bundle
+    # OpenSSL is not bundled on macOS: Qt uses its native Apple TLS backend and
+    # keys and CSRs are generated with Security framework. Only a build with
+    # -DRANGE_NATIVE_KEY_TOOL=OFF, which runs the openssl tool, embeds the tool
+    # together with the libraries it links against.
+    if (OPENSSL_ROOT AND NOT RANGE_NATIVE_KEY_TOOL)
+        # This copies the already-built openssl tool and libraries into the bundle
         add_custom_target(embed-openssl-tool ALL
+            COMMAND ${CMAKE_COMMAND} -E make_directory ${APP_DIR_NEW}/Contents/Frameworks
             COMMAND ${CMAKE_COMMAND} -E copy ${OPENSSL_ROOT}/lib/libcrypto.3.dylib ${APP_DIR_NEW}/Contents/Frameworks/
             COMMAND ${CMAKE_COMMAND} -E copy ${OPENSSL_ROOT}/lib/libssl.3.dylib ${APP_DIR_NEW}/Contents/Frameworks/
             # Fix dylib identities
@@ -330,7 +324,11 @@ elseif(APPLE)
             COMMAND install_name_tool -id @rpath/libssl.3.dylib ${APP_DIR_NEW}/Contents/Frameworks/libssl.3.dylib
             # Fix libssl -> libcrypto reference (use REAL path to match what's embedded in the binary)
             COMMAND install_name_tool -change ${OPENSSL_ROOT_REAL}/lib/libcrypto.3.dylib @rpath/libcrypto.3.dylib ${APP_DIR_NEW}/Contents/Frameworks/libssl.3.dylib
-            ${_openssl_tool_cmds}
+            COMMAND ${CMAKE_COMMAND} -E copy ${OPENSSL_ROOT}/bin/openssl ${APP_DIR_NEW}/Contents/MacOS/
+            # Fix openssl binary references and add rpath
+            COMMAND install_name_tool -change ${OPENSSL_ROOT_REAL}/lib/libssl.3.dylib @rpath/libssl.3.dylib ${APP_DIR_NEW}/Contents/MacOS/openssl
+            COMMAND install_name_tool -change ${OPENSSL_ROOT_REAL}/lib/libcrypto.3.dylib @rpath/libcrypto.3.dylib ${APP_DIR_NEW}/Contents/MacOS/openssl
+            COMMAND install_name_tool -add_rpath @executable_path/../Frameworks ${APP_DIR_NEW}/Contents/MacOS/openssl
             DEPENDS deploy-qt
             COMMENT "Embedding openssl-tool"
             VERBATIM
