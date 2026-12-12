@@ -1,3 +1,23 @@
+## Version 1.2.0
+
+### Improvements
+
+- New **Session > Reports** lists the reports stored in the Cloud (action
+  `list-reports`), filtered by the day of receipt, the type (user, crash or usage
+  report), the user and the number of reports. A report can be viewed, and one or more selected reports can be
+  downloaded as text files (action `report-download`) or, after a confirmation,
+  removed from the Cloud (action `report-remove`)
+- New **Session > Submit report** submits a report with an optional comment to
+  the Cloud (action `report-submit`, formerly `submit-report`). The report is
+  written in the window or loaded from a text file
+- Help pages of both actions in English and Slovak
+
+### Upgrade notes
+
+- These actions require Cloud server 1.3.0 or newer. Older servers know only
+  the former action name `submit-report`, so the crash report cannot be sent to
+  them either
+
 ## Version 1.1.0
 
 ### Improvements

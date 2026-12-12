@@ -4,147 +4,167 @@
 <context>
     <name>Action</name>
     <message>
-        <location filename="../src/action.cpp" line="104"/>
-        <location filename="../src/action.cpp" line="156"/>
+        <location filename="../src/action.cpp" line="108"/>
+        <location filename="../src/action.cpp" line="162"/>
         <source>Help</source>
         <translation>Pomocník</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="96"/>
+        <location filename="../src/action.cpp" line="100"/>
         <source>Application settings</source>
         <translation>Nastavenia aplikácie</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="91"/>
+        <location filename="../src/action.cpp" line="95"/>
         <source>Certificates</source>
         <translation>Certifikáty</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="91"/>
+        <location filename="../src/action.cpp" line="95"/>
         <source>Open certificates folder in file browser.</source>
         <translation>Otvorí priečinok s certifikátmi v prehliadači súborov.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="92"/>
+        <location filename="../src/action.cpp" line="96"/>
         <source>Data</source>
         <translation>Dáta</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="92"/>
+        <location filename="../src/action.cpp" line="96"/>
         <source>Open data folder in file browser.</source>
         <translation>Otvorí dátový priečinok v prehliadači súborov.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="93"/>
+        <location filename="../src/action.cpp" line="97"/>
         <source>Logs</source>
         <translation>Záznamy</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="93"/>
+        <location filename="../src/action.cpp" line="97"/>
         <source>Open log folder in file browser.</source>
         <translation>Otvorí priečinok so záznamami v prehliadači súborov.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="94"/>
+        <location filename="../src/action.cpp" line="98"/>
         <source>Sessions</source>
         <translation>Relácie</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="94"/>
+        <location filename="../src/action.cpp" line="98"/>
         <source>Open session folder in file browser.</source>
         <translation>Otvorí priečinok s reláciami v prehliadači súborov.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="95"/>
+        <location filename="../src/action.cpp" line="99"/>
         <source>Temporary files</source>
         <translation>Dočasné súbory</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="95"/>
+        <location filename="../src/action.cpp" line="99"/>
         <source>Open temporary files folder in file browser.</source>
         <translation>Otvorí priečinok s dočasnými súbormi v prehliadači súborov.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="97"/>
+        <location filename="../src/action.cpp" line="101"/>
         <source>Ribbon layout</source>
         <translation>Rozloženie s pásom kariet</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="97"/>
+        <location filename="../src/action.cpp" line="101"/>
         <source>Show commands in a ribbon instead of menus and tool bars.</source>
         <translation>Zobraziť príkazy na páse kariet namiesto ponúk a panelov nástrojov.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="98"/>
+        <location filename="../src/action.cpp" line="102"/>
         <source>Compact ribbon</source>
         <translation>Kompaktný pás kariet</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="98"/>
+        <location filename="../src/action.cpp" line="102"/>
         <source>Show the ribbon in less vertical space, with smaller buttons and no group titles.</source>
         <translation>Zobraziť pás kariet s menšou výškou, menšími tlačidlami a bez názvov skupín.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="99"/>
+        <location filename="../src/action.cpp" line="103"/>
         <source>Check for update</source>
         <translation>Overiť aktualizáciu</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="100"/>
-        <location filename="../src/action.cpp" line="238"/>
+        <location filename="../src/action.cpp" line="104"/>
+        <location filename="../src/action.cpp" line="244"/>
         <source>About</source>
         <translation>O aplikácii</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="101"/>
-        <location filename="../src/action.cpp" line="253"/>
+        <location filename="../src/action.cpp" line="105"/>
+        <location filename="../src/action.cpp" line="259"/>
         <source>About Qt</source>
         <translation>O knižnici Qt</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="102"/>
-        <location filename="../src/action.cpp" line="272"/>
+        <location filename="../src/action.cpp" line="106"/>
+        <location filename="../src/action.cpp" line="278"/>
         <source>License</source>
         <translation>Licencia</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="103"/>
+        <location filename="../src/action.cpp" line="107"/>
         <source>Release notes</source>
         <translation>Poznámky k vydaniu</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="105"/>
+        <location filename="../src/action.cpp" line="109"/>
         <source>Quit</source>
         <translation>Skončiť</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="106"/>
+        <location filename="../src/action.cpp" line="110"/>
         <source>Session manager</source>
         <translation>Správca relácií</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="107"/>
+        <location filename="../src/action.cpp" line="111"/>
         <source>Statistics</source>
         <translation>Štatistika</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="108"/>
+        <location filename="../src/action.cpp" line="112"/>
         <source>IP filter</source>
         <translation>Filter IP adries</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="142"/>
-        <location filename="../src/action.cpp" line="143"/>
+        <location filename="../src/action.cpp" line="113"/>
+        <source>Reports</source>
+        <translation>Hlásenia</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="113"/>
+        <source>List, download and remove reports stored in Cloud.</source>
+        <translation>Zobrazí, stiahne a odstráni hlásenia uložené v Cloude.</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="114"/>
+        <source>Submit report</source>
+        <translation>Odoslať hlásenie</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="114"/>
+        <source>Submit a report to Cloud.</source>
+        <translation>Odošle hlásenie do Cloudu.</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="148"/>
+        <location filename="../src/action.cpp" line="149"/>
         <source>Failed to open folder</source>
         <translation>Nepodarilo sa otvoriť priečinok</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="153"/>
+        <location filename="../src/action.cpp" line="159"/>
         <source>General</source>
         <translation>Všeobecné</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="154"/>
+        <location filename="../src/action.cpp" line="160"/>
         <source>Tutorials</source>
         <translation>Návody</translation>
     </message>
@@ -750,6 +770,396 @@
     </message>
 </context>
 <context>
+    <name>CloudReportSubmitDialog</name>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="35"/>
+        <source>Submit report to Cloud</source>
+        <translation>Odoslať hlásenie do Cloudu</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="40"/>
+        <source>Report</source>
+        <translation>Hlásenie</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="45"/>
+        <source>Write the report or load it from a text file, for example a log.</source>
+        <translation>Napíšte hlásenie alebo ho načítajte z textového súboru, napríklad z logu.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="47"/>
+        <source>Load from file</source>
+        <translation>Načítať zo súboru</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="50"/>
+        <source>Comment (optional)</source>
+        <translation>Komentár (nepovinný)</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="65"/>
+        <source>Close</source>
+        <translation>Zatvoriť</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="68"/>
+        <source>Submit</source>
+        <translation>Odoslať</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="91"/>
+        <source>Discard report?</source>
+        <translation>Zahodiť hlásenie?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="92"/>
+        <source>Submission of the report was not confirmed by Cloud. Close the window and discard the report?</source>
+        <translation>Cloud nepotvrdil prijatie hlásenia. Zatvoriť okno a zahodiť hlásenie?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="112"/>
+        <source>Submitting report to Cloud...</source>
+        <translation>Hlásenie sa odosiela do Cloudu...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="116"/>
+        <source>Report has %1 characters. By default Cloud accepts at most %2.</source>
+        <translation>Počet znakov hlásenia: %1. Cloud v predvolenom nastavení prijme najviac %2.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="120"/>
+        <source>Comment has %1 characters. By default Cloud accepts at most %2.</source>
+        <translation>Počet znakov komentára: %1. Cloud v predvolenom nastavení prijme najviac %2.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="135"/>
+        <source>Load report from file</source>
+        <translation>Načítať hlásenie zo súboru</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="137"/>
+        <source>Text files</source>
+        <translation>Textové súbory</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="137"/>
+        <source>All files</source>
+        <translation>Všetky súbory</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="147"/>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="154"/>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="159"/>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="167"/>
+        <source>Failed to load file</source>
+        <translation>Nepodarilo sa načítať súbor</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="147"/>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="154"/>
+        <source>Failed to read file:</source>
+        <translation>Nepodarilo sa prečítať súbor:</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="159"/>
+        <source>The file is too big to be submitted as a report.</source>
+        <translation>Súbor je príliš veľký na to, aby sa dal odoslať ako hlásenie.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="167"/>
+        <source>The file is not a text file in UTF-8 encoding.</source>
+        <translation>Súbor nie je textový súbor v kódovaní UTF-8.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="172"/>
+        <source>Replace report?</source>
+        <translation>Nahradiť hlásenie?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="172"/>
+        <source>Replace the written report with content of the file?</source>
+        <translation>Nahradiť napísané hlásenie obsahom súboru?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="197"/>
+        <source>Cloud transfer failed</source>
+        <translation>Prenos z Cloudu zlyhal</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="197"/>
+        <source>Failed to submit report to Cloud.</source>
+        <translation>Nepodarilo sa odoslať hlásenie do Cloudu.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="205"/>
+        <source>Report submitted</source>
+        <translation>Hlásenie bolo odoslané</translation>
+    </message>
+</context>
+<context>
+    <name>CloudReportsDialog</name>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="71"/>
+        <source>Cloud reports</source>
+        <translation>Hlásenia v Cloude</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="81"/>
+        <source>From</source>
+        <translation>Od</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="88"/>
+        <source>To</source>
+        <translation>Do</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="95"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="376"/>
+        <source>Type</source>
+        <translation>Typ</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="97"/>
+        <source>All types</source>
+        <translation>Všetky typy</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="104"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="377"/>
+        <source>User</source>
+        <translation>Užívateľ</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="106"/>
+        <source>All users</source>
+        <translation>Všetci užívatelia</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="110"/>
+        <source>Limit</source>
+        <translation>Limit</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="139"/>
+        <source>Refresh</source>
+        <translation>Obnoviť</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="144"/>
+        <source>View</source>
+        <translation>Zobraziť</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="147"/>
+        <source>Download</source>
+        <translation>Stiahnuť</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="150"/>
+        <source>Remove</source>
+        <translation>Odstrániť</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="153"/>
+        <source>Close</source>
+        <translation>Zatvoriť</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="183"/>
+        <source>Loading list of reports from Cloud...</source>
+        <translation>Načítava sa zoznam hlásení z Cloudu...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="191"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="216"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="246"/>
+        <source>Cloud transfer failed</source>
+        <translation>Prenos z Cloudu zlyhal</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="191"/>
+        <source>Failed to request list of reports from Cloud.</source>
+        <translation>Nepodarilo sa vyžiadať zoznam hlásení z Cloudu.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="201"/>
+        <source>Downloading reports from Cloud...</source>
+        <translation>Hlásenia sa sťahujú z Cloudu...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="216"/>
+        <source>Failed to request report download from Cloud.</source>
+        <translation>Nepodarilo sa vyžiadať stiahnutie hlásení z Cloudu.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="231"/>
+        <source>Removing reports from Cloud...</source>
+        <translation>Hlásenia sa odstraňujú z Cloudu...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="246"/>
+        <source>Failed to request report removal from Cloud.</source>
+        <translation>Nepodarilo sa vyžiadať odstránenie hlásení z Cloudu.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="301"/>
+        <source>Report from %1 received %2</source>
+        <translation>Hlásenie od %1 prijaté %2</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="304"/>
+        <source>Report</source>
+        <translation>Hlásenie</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="342"/>
+        <source>Saved reports: %1 of %2</source>
+        <translation>Uložené hlásenia: %1 z %2</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="347"/>
+        <source>Failed to save reports</source>
+        <translation>Nepodarilo sa uložiť hlásenia</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="348"/>
+        <source>Failed to write files:</source>
+        <translation>Nepodarilo sa zapísať súbory:</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="353"/>
+        <source>Reports are missing</source>
+        <translation>Niektoré hlásenia chýbajú</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="354"/>
+        <source>Cloud did not return all selected reports. Refresh the list or select fewer reports at once.</source>
+        <translation>Cloud nevrátil všetky vybrané hlásenia. Obnovte zoznam alebo vyberte menej hlásení naraz.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="375"/>
+        <source>Received</source>
+        <translation>Prijaté</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="378"/>
+        <source>Address</source>
+        <translation>Adresa</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="379"/>
+        <source>Size</source>
+        <translation>Veľkosť</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="380"/>
+        <source>Comment</source>
+        <translation>Komentár</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="381"/>
+        <source>ID</source>
+        <translation>ID</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="390"/>
+        <source>User report</source>
+        <translation>Hlásenie užívateľa</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="391"/>
+        <source>Crash report</source>
+        <translation>Hlásenie o páde</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="392"/>
+        <source>Usage report</source>
+        <translation>Hlásenie o používaní</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="393"/>
+        <source>Unknown</source>
+        <translation>Neznámy</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="446"/>
+        <source>Save report</source>
+        <translation>Uložiť hlásenie</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="448"/>
+        <source>Text files</source>
+        <translation>Textové súbory</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="452"/>
+        <source>Save reports to folder</source>
+        <translation>Uložiť hlásenia do priečinka</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="474"/>
+        <source>Are you sure you want to remove selected reports from Cloud? Removed reports cannot be restored.</source>
+        <translation>Naozaj chcete odstrániť vybrané hlásenia z Cloudu? Odstránené hlásenia nie je možné obnoviť.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="475"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="543"/>
+        <source>Number of reports: %1</source>
+        <translation>Počet hlásení: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="486"/>
+        <source>Remove reports?</source>
+        <translation>Odstrániť hlásenia?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="546"/>
+        <source>More reports match the filter. Narrow the filter or increase the limit.</source>
+        <translation>Filtru zodpovedá viac hlásení. Zúžte filter alebo zvýšte limit.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="576"/>
+        <source>Report not found</source>
+        <translation>Hlásenie sa nenašlo</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="576"/>
+        <source>The report is no longer stored in Cloud.</source>
+        <translation>Hlásenie už nie je uložené v Cloude.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="600"/>
+        <source>Removed reports: %1 of %2</source>
+        <translation>Odstránené hlásenia: %1 z %2</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="606"/>
+        <source>Reports were not removed</source>
+        <translation>Hlásenia neboli odstránené</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="607"/>
+        <source>Cloud did not remove all selected reports. Refresh the list to see which reports are still stored.</source>
+        <translation>Cloud neodstránil všetky vybrané hlásenia. Obnovte zoznam, aby ste videli, ktoré hlásenia sú stále uložené.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="621"/>
+        <source>List of reports could not be loaded from Cloud.</source>
+        <translation>Zoznam hlásení sa nepodarilo načítať z Cloudu.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="624"/>
+        <source>Removal of reports was not confirmed by Cloud. Refresh the list to see which reports are still stored.</source>
+        <translation>Cloud nepotvrdil odstránenie hlásení. Obnovte zoznam, aby ste videli, ktoré hlásenia sú stále uložené.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="627"/>
+        <source>Reports could not be downloaded from Cloud.</source>
+        <translation>Hlásenia sa nepodarilo stiahnuť z Cloudu.</translation>
+    </message>
+</context>
+<context>
     <name>CloudSessionComboBox</name>
     <message>
         <location filename="../src/cloud_session_combo_box.cpp" line="14"/>
@@ -1069,62 +1479,62 @@
     </message>
     <message>
         <location filename="../src/main_window.cpp" line="200"/>
-        <location filename="../src/main_window.cpp" line="350"/>
-        <location filename="../src/main_window.cpp" line="377"/>
+        <location filename="../src/main_window.cpp" line="354"/>
+        <location filename="../src/main_window.cpp" line="383"/>
         <source>Application</source>
         <translation>Aplikácia</translation>
     </message>
     <message>
         <location filename="../src/main_window.cpp" line="202"/>
-        <location filename="../src/main_window.cpp" line="379"/>
+        <location filename="../src/main_window.cpp" line="385"/>
         <source>Folders</source>
         <translation>Priečinky</translation>
     </message>
     <message>
         <location filename="../src/main_window.cpp" line="224"/>
-        <location filename="../src/main_window.cpp" line="360"/>
-        <location filename="../src/main_window.cpp" line="362"/>
+        <location filename="../src/main_window.cpp" line="364"/>
+        <location filename="../src/main_window.cpp" line="366"/>
         <source>Session</source>
         <translation>Relácia</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="236"/>
-        <location filename="../src/main_window.cpp" line="355"/>
+        <location filename="../src/main_window.cpp" line="238"/>
+        <location filename="../src/main_window.cpp" line="359"/>
         <source>Help</source>
         <translation>Pomocník</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="285"/>
+        <location filename="../src/main_window.cpp" line="287"/>
         <source>Session toolbar</source>
         <translation>Panel nástrojov relácie</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="292"/>
+        <location filename="../src/main_window.cpp" line="296"/>
         <source>Application toolbar</source>
         <translation>Panel nástrojov aplikácie</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="363"/>
+        <location filename="../src/main_window.cpp" line="367"/>
         <source>Manager</source>
         <translation>Správca</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="370"/>
+        <location filename="../src/main_window.cpp" line="376"/>
         <source>Select active session</source>
         <translation>Vybrať aktívnu reláciu</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="386"/>
+        <location filename="../src/main_window.cpp" line="392"/>
         <source>Software</source>
         <translation>Softvér</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="387"/>
+        <location filename="../src/main_window.cpp" line="393"/>
         <source>Update</source>
         <translation>Aktualizácia</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="399"/>
+        <location filename="../src/main_window.cpp" line="405"/>
         <source>No session</source>
         <translation>Žiadna relácia</translation>
     </message>
@@ -1132,32 +1542,32 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/action.cpp" line="34"/>
+        <location filename="../src/action.cpp" line="36"/>
         <source>Application</source>
         <translation>Aplikácia</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="35"/>
+        <location filename="../src/action.cpp" line="37"/>
         <source>Session</source>
         <translation>Relácia</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="36"/>
+        <location filename="../src/action.cpp" line="38"/>
         <source>View</source>
         <translation>Zobraziť</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="37"/>
+        <location filename="../src/action.cpp" line="39"/>
         <source>Edit</source>
         <translation>Upraviť</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="38"/>
+        <location filename="../src/action.cpp" line="40"/>
         <source>Debug</source>
         <translation>Ladiť</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="39"/>
+        <location filename="../src/action.cpp" line="41"/>
         <source>Cloud</source>
         <translation></translation>
     </message>

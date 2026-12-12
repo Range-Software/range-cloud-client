@@ -4,147 +4,167 @@
 <context>
     <name>Action</name>
     <message>
-        <location filename="../src/action.cpp" line="91"/>
+        <location filename="../src/action.cpp" line="95"/>
         <source>Certificates</source>
         <translation>Certificados</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="91"/>
+        <location filename="../src/action.cpp" line="95"/>
         <source>Open certificates folder in file browser.</source>
         <translation>Abre la carpeta de certificados en el explorador de archivos.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="92"/>
+        <location filename="../src/action.cpp" line="96"/>
         <source>Data</source>
         <translation>Datos</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="92"/>
+        <location filename="../src/action.cpp" line="96"/>
         <source>Open data folder in file browser.</source>
         <translation>Abre la carpeta de datos en el explorador de archivos.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="93"/>
+        <location filename="../src/action.cpp" line="97"/>
         <source>Logs</source>
         <translation>Registros</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="93"/>
+        <location filename="../src/action.cpp" line="97"/>
         <source>Open log folder in file browser.</source>
         <translation>Abre la carpeta de registros en el explorador de archivos.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="94"/>
+        <location filename="../src/action.cpp" line="98"/>
         <source>Sessions</source>
         <translation>Sesiones</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="94"/>
+        <location filename="../src/action.cpp" line="98"/>
         <source>Open session folder in file browser.</source>
         <translation>Abre la carpeta de sesiones en el explorador de archivos.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="95"/>
+        <location filename="../src/action.cpp" line="99"/>
         <source>Temporary files</source>
         <translation>Archivos temporales</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="95"/>
+        <location filename="../src/action.cpp" line="99"/>
         <source>Open temporary files folder in file browser.</source>
         <translation>Abre la carpeta de archivos temporales en el explorador de archivos.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="96"/>
+        <location filename="../src/action.cpp" line="100"/>
         <source>Application settings</source>
         <translation>Configuración de la aplicación</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="97"/>
+        <location filename="../src/action.cpp" line="101"/>
         <source>Ribbon layout</source>
         <translation>Diseño con cinta</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="97"/>
+        <location filename="../src/action.cpp" line="101"/>
         <source>Show commands in a ribbon instead of menus and tool bars.</source>
         <translation>Mostrar los comandos en una cinta en lugar de menús y barras de herramientas.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="98"/>
+        <location filename="../src/action.cpp" line="102"/>
         <source>Compact ribbon</source>
         <translation>Cinta compacta</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="98"/>
+        <location filename="../src/action.cpp" line="102"/>
         <source>Show the ribbon in less vertical space, with smaller buttons and no group titles.</source>
         <translation>Mostrar la cinta con menos altura, botones más pequeños y sin títulos de grupo.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="99"/>
+        <location filename="../src/action.cpp" line="103"/>
         <source>Check for update</source>
         <translation>Buscar actualizaciones</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="100"/>
-        <location filename="../src/action.cpp" line="238"/>
+        <location filename="../src/action.cpp" line="104"/>
+        <location filename="../src/action.cpp" line="244"/>
         <source>About</source>
         <translation>Acerca de</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="101"/>
-        <location filename="../src/action.cpp" line="253"/>
+        <location filename="../src/action.cpp" line="105"/>
+        <location filename="../src/action.cpp" line="259"/>
         <source>About Qt</source>
         <translation>Acerca de Qt</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="102"/>
-        <location filename="../src/action.cpp" line="272"/>
+        <location filename="../src/action.cpp" line="106"/>
+        <location filename="../src/action.cpp" line="278"/>
         <source>License</source>
         <translation>Licencia</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="103"/>
+        <location filename="../src/action.cpp" line="107"/>
         <source>Release notes</source>
         <translation>Notas de la versión</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="104"/>
-        <location filename="../src/action.cpp" line="156"/>
+        <location filename="../src/action.cpp" line="108"/>
+        <location filename="../src/action.cpp" line="162"/>
         <source>Help</source>
         <translation>Ayuda</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="105"/>
+        <location filename="../src/action.cpp" line="109"/>
         <source>Quit</source>
         <translation>Salir</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="106"/>
+        <location filename="../src/action.cpp" line="110"/>
         <source>Session manager</source>
         <translation>Gestor de sesiones</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="107"/>
+        <location filename="../src/action.cpp" line="111"/>
         <source>Statistics</source>
         <translation>Estadísticas</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="108"/>
+        <location filename="../src/action.cpp" line="112"/>
         <source>IP filter</source>
         <translation>Filtro de IP</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="142"/>
-        <location filename="../src/action.cpp" line="143"/>
+        <location filename="../src/action.cpp" line="113"/>
+        <source>Reports</source>
+        <translation>Informes</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="113"/>
+        <source>List, download and remove reports stored in Cloud.</source>
+        <translation>Mostrar, descargar y eliminar los informes guardados en la nube.</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="114"/>
+        <source>Submit report</source>
+        <translation>Enviar informe</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="114"/>
+        <source>Submit a report to Cloud.</source>
+        <translation>Enviar un informe a la nube.</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="148"/>
+        <location filename="../src/action.cpp" line="149"/>
         <source>Failed to open folder</source>
         <translation>No se pudo abrir la carpeta</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="153"/>
+        <location filename="../src/action.cpp" line="159"/>
         <source>General</source>
         <translation>General</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="154"/>
+        <location filename="../src/action.cpp" line="160"/>
         <source>Tutorials</source>
         <translation>Tutoriales</translation>
     </message>
@@ -750,6 +770,396 @@
     </message>
 </context>
 <context>
+    <name>CloudReportSubmitDialog</name>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="35"/>
+        <source>Submit report to Cloud</source>
+        <translation>Enviar informe a la nube</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="40"/>
+        <source>Report</source>
+        <translation>Informe</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="45"/>
+        <source>Write the report or load it from a text file, for example a log.</source>
+        <translation>Escriba el informe o cárguelo desde un archivo de texto, por ejemplo un registro.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="47"/>
+        <source>Load from file</source>
+        <translation>Cargar desde archivo</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="50"/>
+        <source>Comment (optional)</source>
+        <translation>Comentario (opcional)</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="65"/>
+        <source>Close</source>
+        <translation>Cerrar</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="68"/>
+        <source>Submit</source>
+        <translation>Enviar</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="91"/>
+        <source>Discard report?</source>
+        <translation>¿Descartar el informe?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="92"/>
+        <source>Submission of the report was not confirmed by Cloud. Close the window and discard the report?</source>
+        <translation>La nube no ha confirmado la recepción del informe. ¿Cerrar la ventana y descartar el informe?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="112"/>
+        <source>Submitting report to Cloud...</source>
+        <translation>Enviando el informe a la nube...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="116"/>
+        <source>Report has %1 characters. By default Cloud accepts at most %2.</source>
+        <translation>El informe tiene %1 caracteres. De forma predeterminada, la nube acepta como máximo %2.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="120"/>
+        <source>Comment has %1 characters. By default Cloud accepts at most %2.</source>
+        <translation>El comentario tiene %1 caracteres. De forma predeterminada, la nube acepta como máximo %2.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="135"/>
+        <source>Load report from file</source>
+        <translation>Cargar informe desde archivo</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="137"/>
+        <source>Text files</source>
+        <translation>Archivos de texto</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="137"/>
+        <source>All files</source>
+        <translation>Todos los archivos</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="147"/>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="154"/>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="159"/>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="167"/>
+        <source>Failed to load file</source>
+        <translation>No se pudo cargar el archivo</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="147"/>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="154"/>
+        <source>Failed to read file:</source>
+        <translation>No se pudo leer el archivo:</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="159"/>
+        <source>The file is too big to be submitted as a report.</source>
+        <translation>El archivo es demasiado grande para enviarlo como informe.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="167"/>
+        <source>The file is not a text file in UTF-8 encoding.</source>
+        <translation>El archivo no es un archivo de texto con codificación UTF-8.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="172"/>
+        <source>Replace report?</source>
+        <translation>¿Reemplazar el informe?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="172"/>
+        <source>Replace the written report with content of the file?</source>
+        <translation>¿Reemplazar el informe escrito por el contenido del archivo?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="197"/>
+        <source>Cloud transfer failed</source>
+        <translation>Error de transferencia con la nube</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="197"/>
+        <source>Failed to submit report to Cloud.</source>
+        <translation>No se pudo enviar el informe a la nube.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="205"/>
+        <source>Report submitted</source>
+        <translation>Informe enviado</translation>
+    </message>
+</context>
+<context>
+    <name>CloudReportsDialog</name>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="71"/>
+        <source>Cloud reports</source>
+        <translation>Informes de la nube</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="81"/>
+        <source>From</source>
+        <translation>Desde</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="88"/>
+        <source>To</source>
+        <translation>Hasta</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="95"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="376"/>
+        <source>Type</source>
+        <translation>Tipo</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="97"/>
+        <source>All types</source>
+        <translation>Todos los tipos</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="104"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="377"/>
+        <source>User</source>
+        <translation>Usuario</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="106"/>
+        <source>All users</source>
+        <translation>Todos los usuarios</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="110"/>
+        <source>Limit</source>
+        <translation>Límite</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="139"/>
+        <source>Refresh</source>
+        <translation>Actualizar</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="144"/>
+        <source>View</source>
+        <translation>Ver</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="147"/>
+        <source>Download</source>
+        <translation>Descargar</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="150"/>
+        <source>Remove</source>
+        <translation>Eliminar</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="153"/>
+        <source>Close</source>
+        <translation>Cerrar</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="183"/>
+        <source>Loading list of reports from Cloud...</source>
+        <translation>Cargando la lista de informes de la nube...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="191"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="216"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="246"/>
+        <source>Cloud transfer failed</source>
+        <translation>Error de transferencia con la nube</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="191"/>
+        <source>Failed to request list of reports from Cloud.</source>
+        <translation>No se pudo solicitar la lista de informes de la nube.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="201"/>
+        <source>Downloading reports from Cloud...</source>
+        <translation>Descargando informes de la nube...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="216"/>
+        <source>Failed to request report download from Cloud.</source>
+        <translation>No se pudo solicitar la descarga de informes de la nube.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="231"/>
+        <source>Removing reports from Cloud...</source>
+        <translation>Eliminando informes de la nube...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="246"/>
+        <source>Failed to request report removal from Cloud.</source>
+        <translation>No se pudo solicitar la eliminación de informes de la nube.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="301"/>
+        <source>Report from %1 received %2</source>
+        <translation>Informe de %1 recibido el %2</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="304"/>
+        <source>Report</source>
+        <translation>Informe</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="342"/>
+        <source>Saved reports: %1 of %2</source>
+        <translation>Informes guardados: %1 de %2</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="347"/>
+        <source>Failed to save reports</source>
+        <translation>No se pudieron guardar los informes</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="348"/>
+        <source>Failed to write files:</source>
+        <translation>No se pudieron escribir los archivos:</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="353"/>
+        <source>Reports are missing</source>
+        <translation>Faltan informes</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="354"/>
+        <source>Cloud did not return all selected reports. Refresh the list or select fewer reports at once.</source>
+        <translation>La nube no devolvió todos los informes seleccionados. Actualice la lista o seleccione menos informes a la vez.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="375"/>
+        <source>Received</source>
+        <translation>Recibido</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="378"/>
+        <source>Address</source>
+        <translation>Dirección</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="379"/>
+        <source>Size</source>
+        <translation>Tamaño</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="380"/>
+        <source>Comment</source>
+        <translation>Comentario</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="381"/>
+        <source>ID</source>
+        <translation>ID</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="390"/>
+        <source>User report</source>
+        <translation>Informe de usuario</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="391"/>
+        <source>Crash report</source>
+        <translation>Informe de fallo</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="392"/>
+        <source>Usage report</source>
+        <translation>Informe de uso</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="393"/>
+        <source>Unknown</source>
+        <translation>Desconocido</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="446"/>
+        <source>Save report</source>
+        <translation>Guardar informe</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="448"/>
+        <source>Text files</source>
+        <translation>Archivos de texto</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="452"/>
+        <source>Save reports to folder</source>
+        <translation>Guardar informes en una carpeta</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="474"/>
+        <source>Are you sure you want to remove selected reports from Cloud? Removed reports cannot be restored.</source>
+        <translation>¿Seguro que desea eliminar los informes seleccionados de la nube? Los informes eliminados no se pueden recuperar.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="475"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="543"/>
+        <source>Number of reports: %1</source>
+        <translation>Número de informes: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="486"/>
+        <source>Remove reports?</source>
+        <translation>¿Eliminar los informes?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="546"/>
+        <source>More reports match the filter. Narrow the filter or increase the limit.</source>
+        <translation>Hay más informes que coinciden con el filtro. Restrinja el filtro o aumente el límite.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="576"/>
+        <source>Report not found</source>
+        <translation>Informe no encontrado</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="576"/>
+        <source>The report is no longer stored in Cloud.</source>
+        <translation>El informe ya no está guardado en la nube.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="600"/>
+        <source>Removed reports: %1 of %2</source>
+        <translation>Informes eliminados: %1 de %2</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="606"/>
+        <source>Reports were not removed</source>
+        <translation>Los informes no se eliminaron</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="607"/>
+        <source>Cloud did not remove all selected reports. Refresh the list to see which reports are still stored.</source>
+        <translation>La nube no eliminó todos los informes seleccionados. Actualice la lista para ver qué informes siguen guardados.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="621"/>
+        <source>List of reports could not be loaded from Cloud.</source>
+        <translation>No se pudo cargar la lista de informes de la nube.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="624"/>
+        <source>Removal of reports was not confirmed by Cloud. Refresh the list to see which reports are still stored.</source>
+        <translation>La nube no confirmó la eliminación de los informes. Actualice la lista para ver qué informes siguen guardados.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="627"/>
+        <source>Reports could not be downloaded from Cloud.</source>
+        <translation>No se pudieron descargar los informes de la nube.</translation>
+    </message>
+</context>
+<context>
     <name>CloudSessionComboBox</name>
     <message>
         <location filename="../src/cloud_session_combo_box.cpp" line="14"/>
@@ -1069,62 +1479,62 @@
     </message>
     <message>
         <location filename="../src/main_window.cpp" line="200"/>
-        <location filename="../src/main_window.cpp" line="350"/>
-        <location filename="../src/main_window.cpp" line="377"/>
+        <location filename="../src/main_window.cpp" line="354"/>
+        <location filename="../src/main_window.cpp" line="383"/>
         <source>Application</source>
         <translation>Aplicación</translation>
     </message>
     <message>
         <location filename="../src/main_window.cpp" line="202"/>
-        <location filename="../src/main_window.cpp" line="379"/>
+        <location filename="../src/main_window.cpp" line="385"/>
         <source>Folders</source>
         <translation>Carpetas</translation>
     </message>
     <message>
         <location filename="../src/main_window.cpp" line="224"/>
-        <location filename="../src/main_window.cpp" line="360"/>
-        <location filename="../src/main_window.cpp" line="362"/>
+        <location filename="../src/main_window.cpp" line="364"/>
+        <location filename="../src/main_window.cpp" line="366"/>
         <source>Session</source>
         <translation>Sesión</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="236"/>
-        <location filename="../src/main_window.cpp" line="355"/>
+        <location filename="../src/main_window.cpp" line="238"/>
+        <location filename="../src/main_window.cpp" line="359"/>
         <source>Help</source>
         <translation>Ayuda</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="285"/>
+        <location filename="../src/main_window.cpp" line="287"/>
         <source>Session toolbar</source>
         <translation>Barra de herramientas de sesión</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="292"/>
+        <location filename="../src/main_window.cpp" line="296"/>
         <source>Application toolbar</source>
         <translation>Barra de herramientas de la aplicación</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="363"/>
+        <location filename="../src/main_window.cpp" line="367"/>
         <source>Manager</source>
         <translation>Gestor</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="370"/>
+        <location filename="../src/main_window.cpp" line="376"/>
         <source>Select active session</source>
         <translation>Seleccionar la sesión activa</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="386"/>
+        <location filename="../src/main_window.cpp" line="392"/>
         <source>Software</source>
         <translation>Software</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="387"/>
+        <location filename="../src/main_window.cpp" line="393"/>
         <source>Update</source>
         <translation>Actualizar</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="399"/>
+        <location filename="../src/main_window.cpp" line="405"/>
         <source>No session</source>
         <translation>Sin sesión</translation>
     </message>
@@ -1132,32 +1542,32 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/action.cpp" line="34"/>
+        <location filename="../src/action.cpp" line="36"/>
         <source>Application</source>
         <translation>Aplicación</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="35"/>
+        <location filename="../src/action.cpp" line="37"/>
         <source>Session</source>
         <translation>Sesión</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="36"/>
+        <location filename="../src/action.cpp" line="38"/>
         <source>View</source>
         <translation>Ver</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="37"/>
+        <location filename="../src/action.cpp" line="39"/>
         <source>Edit</source>
         <translation>Editar</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="38"/>
+        <location filename="../src/action.cpp" line="40"/>
         <source>Debug</source>
         <translation>Depuración</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="39"/>
+        <location filename="../src/action.cpp" line="41"/>
         <source>Cloud</source>
         <translation>Nube</translation>
     </message>

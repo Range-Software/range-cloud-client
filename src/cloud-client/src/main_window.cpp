@@ -225,6 +225,8 @@ QMenu *MainWindow::createSessionMenu(QWidget *parent)
     menuSession->addAction(this->actionList->getAction(Action::ACTION_CLOUD_SESSION_MANAGER));
     menuSession->addAction(this->actionList->getAction(Action::ACTION_CLOUD_STATISTICS));
     menuSession->addAction(this->actionList->getAction(Action::ACTION_CLOUD_IP_FILTER));
+    menuSession->addAction(this->actionList->getAction(Action::ACTION_CLOUD_REPORTS));
+    menuSession->addAction(this->actionList->getAction(Action::ACTION_CLOUD_REPORT_SUBMIT));
     R_LOG_TRACE_OUT;
     return menuSession;
 }
@@ -288,6 +290,8 @@ void MainWindow::createToolBars()
     sessionToolBar->addAction(action(Action::ACTION_CLOUD_SESSION_MANAGER));
     sessionToolBar->addAction(action(Action::ACTION_CLOUD_STATISTICS));
     sessionToolBar->addAction(action(Action::ACTION_CLOUD_IP_FILTER));
+    sessionToolBar->addAction(action(Action::ACTION_CLOUD_REPORTS));
+    sessionToolBar->addAction(action(Action::ACTION_CLOUD_REPORT_SUBMIT));
 
     QToolBar *applicationToolBar = this->createToolBar("applicationToolBar",tr("Application toolbar"));
 
@@ -363,6 +367,8 @@ void MainWindow::createRibbon()
     group->addLargeAction(action(Action::ACTION_CLOUD_SESSION_MANAGER),tr("Manager"));
     group->addLargeAction(action(Action::ACTION_CLOUD_STATISTICS));
     group->addLargeAction(action(Action::ACTION_CLOUD_IP_FILTER));
+    group->addLargeAction(action(Action::ACTION_CLOUD_REPORTS));
+    group->addLargeAction(action(Action::ACTION_CLOUD_REPORT_SUBMIT));
     // Session combo box is on the tool bar, which the ribbon layout hides.
     this->ribbonSessionButton = group->addSmallMenu(QString(),
                                                     action(Action::ACTION_CLOUD_SESSION_MANAGER)->icon(),

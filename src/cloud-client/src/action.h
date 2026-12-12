@@ -57,6 +57,8 @@ class Action : public RAction
             ACTION_CLOUD_SESSION_MANAGER,
             ACTION_CLOUD_STATISTICS,
             ACTION_CLOUD_IP_FILTER,
+            ACTION_CLOUD_REPORTS,
+            ACTION_CLOUD_REPORT_SUBMIT,
             ACTION_N_TYPES
         };
 
@@ -159,6 +161,12 @@ class Action : public RAction
 
         //! Open cloud IP filter window.
         void onCloudIpFilter();
+
+        //! Open cloud reports window.
+        void onCloudReports();
+
+        //! Open window submitting report to cloud.
+        void onCloudReportSubmit();
 
 };
 

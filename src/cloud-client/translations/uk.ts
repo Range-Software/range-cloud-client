@@ -4,147 +4,167 @@
 <context>
     <name>Action</name>
     <message>
-        <location filename="../src/action.cpp" line="91"/>
+        <location filename="../src/action.cpp" line="95"/>
         <source>Certificates</source>
         <translation>Сертифікати</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="91"/>
+        <location filename="../src/action.cpp" line="95"/>
         <source>Open certificates folder in file browser.</source>
         <translation>Відкриває теку сертифікатів у файловому менеджері.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="92"/>
+        <location filename="../src/action.cpp" line="96"/>
         <source>Data</source>
         <translation>Дані</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="92"/>
+        <location filename="../src/action.cpp" line="96"/>
         <source>Open data folder in file browser.</source>
         <translation>Відкриває теку даних у файловому менеджері.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="93"/>
+        <location filename="../src/action.cpp" line="97"/>
         <source>Logs</source>
         <translation>Журнали</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="93"/>
+        <location filename="../src/action.cpp" line="97"/>
         <source>Open log folder in file browser.</source>
         <translation>Відкриває теку журналів у файловому менеджері.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="94"/>
+        <location filename="../src/action.cpp" line="98"/>
         <source>Sessions</source>
         <translation>Сеанси</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="94"/>
+        <location filename="../src/action.cpp" line="98"/>
         <source>Open session folder in file browser.</source>
         <translation>Відкриває теку сеансів у файловому менеджері.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="95"/>
+        <location filename="../src/action.cpp" line="99"/>
         <source>Temporary files</source>
         <translation>Тимчасові файли</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="95"/>
+        <location filename="../src/action.cpp" line="99"/>
         <source>Open temporary files folder in file browser.</source>
         <translation>Відкриває теку тимчасових файлів у файловому менеджері.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="96"/>
+        <location filename="../src/action.cpp" line="100"/>
         <source>Application settings</source>
         <translation>Налаштування програми</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="97"/>
+        <location filename="../src/action.cpp" line="101"/>
         <source>Ribbon layout</source>
         <translation>Макет зі стрічкою</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="97"/>
+        <location filename="../src/action.cpp" line="101"/>
         <source>Show commands in a ribbon instead of menus and tool bars.</source>
         <translation>Показувати команди на стрічці замість меню та панелей інструментів.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="98"/>
+        <location filename="../src/action.cpp" line="102"/>
         <source>Compact ribbon</source>
         <translation>Компактна стрічка</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="98"/>
+        <location filename="../src/action.cpp" line="102"/>
         <source>Show the ribbon in less vertical space, with smaller buttons and no group titles.</source>
         <translation>Показувати стрічку меншої висоти, з меншими кнопками та без назв груп.</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="99"/>
+        <location filename="../src/action.cpp" line="103"/>
         <source>Check for update</source>
         <translation>Перевірити оновлення</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="100"/>
-        <location filename="../src/action.cpp" line="238"/>
+        <location filename="../src/action.cpp" line="104"/>
+        <location filename="../src/action.cpp" line="244"/>
         <source>About</source>
         <translation>Про програму</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="101"/>
-        <location filename="../src/action.cpp" line="253"/>
+        <location filename="../src/action.cpp" line="105"/>
+        <location filename="../src/action.cpp" line="259"/>
         <source>About Qt</source>
         <translation>Про Qt</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="102"/>
-        <location filename="../src/action.cpp" line="272"/>
+        <location filename="../src/action.cpp" line="106"/>
+        <location filename="../src/action.cpp" line="278"/>
         <source>License</source>
         <translation>Ліцензія</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="103"/>
+        <location filename="../src/action.cpp" line="107"/>
         <source>Release notes</source>
         <translation>Примітки до випуску</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="104"/>
-        <location filename="../src/action.cpp" line="156"/>
+        <location filename="../src/action.cpp" line="108"/>
+        <location filename="../src/action.cpp" line="162"/>
         <source>Help</source>
         <translation>Довідка</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="105"/>
+        <location filename="../src/action.cpp" line="109"/>
         <source>Quit</source>
         <translation>Вийти</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="106"/>
+        <location filename="../src/action.cpp" line="110"/>
         <source>Session manager</source>
         <translation>Менеджер сеансів</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="107"/>
+        <location filename="../src/action.cpp" line="111"/>
         <source>Statistics</source>
         <translation>Статистика</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="108"/>
+        <location filename="../src/action.cpp" line="112"/>
         <source>IP filter</source>
         <translation>IP-фільтр</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="142"/>
-        <location filename="../src/action.cpp" line="143"/>
+        <location filename="../src/action.cpp" line="113"/>
+        <source>Reports</source>
+        <translation>Звіти</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="113"/>
+        <source>List, download and remove reports stored in Cloud.</source>
+        <translation>Переглянути, завантажити й видалити звіти, збережені в хмарі.</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="114"/>
+        <source>Submit report</source>
+        <translation>Надіслати звіт</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="114"/>
+        <source>Submit a report to Cloud.</source>
+        <translation>Надіслати звіт до хмари.</translation>
+    </message>
+    <message>
+        <location filename="../src/action.cpp" line="148"/>
+        <location filename="../src/action.cpp" line="149"/>
         <source>Failed to open folder</source>
         <translation>Не вдалося відкрити теку</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="153"/>
+        <location filename="../src/action.cpp" line="159"/>
         <source>General</source>
         <translation>Загальні</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="154"/>
+        <location filename="../src/action.cpp" line="160"/>
         <source>Tutorials</source>
         <translation>Посібники</translation>
     </message>
@@ -750,6 +770,396 @@
     </message>
 </context>
 <context>
+    <name>CloudReportSubmitDialog</name>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="35"/>
+        <source>Submit report to Cloud</source>
+        <translation>Надіслати звіт до хмари</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="40"/>
+        <source>Report</source>
+        <translation>Звіт</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="45"/>
+        <source>Write the report or load it from a text file, for example a log.</source>
+        <translation>Напишіть звіт або завантажте його з текстового файлу, наприклад із журналу.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="47"/>
+        <source>Load from file</source>
+        <translation>Завантажити з файлу</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="50"/>
+        <source>Comment (optional)</source>
+        <translation>Коментар (необов&apos;язково)</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="65"/>
+        <source>Close</source>
+        <translation>Закрити</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="68"/>
+        <source>Submit</source>
+        <translation>Надіслати</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="91"/>
+        <source>Discard report?</source>
+        <translation>Відкинути звіт?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="92"/>
+        <source>Submission of the report was not confirmed by Cloud. Close the window and discard the report?</source>
+        <translation>Хмара не підтвердила отримання звіту. Закрити вікно й відкинути звіт?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="112"/>
+        <source>Submitting report to Cloud...</source>
+        <translation>Надсилання звіту до хмари...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="116"/>
+        <source>Report has %1 characters. By default Cloud accepts at most %2.</source>
+        <translation>Кількість символів у звіті: %1. За замовчуванням хмара приймає щонайбільше %2.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="120"/>
+        <source>Comment has %1 characters. By default Cloud accepts at most %2.</source>
+        <translation>Кількість символів у коментарі: %1. За замовчуванням хмара приймає щонайбільше %2.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="135"/>
+        <source>Load report from file</source>
+        <translation>Завантажити звіт із файлу</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="137"/>
+        <source>Text files</source>
+        <translation>Текстові файли</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="137"/>
+        <source>All files</source>
+        <translation>Усі файли</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="147"/>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="154"/>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="159"/>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="167"/>
+        <source>Failed to load file</source>
+        <translation>Не вдалося завантажити файл</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="147"/>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="154"/>
+        <source>Failed to read file:</source>
+        <translation>Не вдалося прочитати файл:</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="159"/>
+        <source>The file is too big to be submitted as a report.</source>
+        <translation>Файл завеликий, щоб надіслати його як звіт.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="167"/>
+        <source>The file is not a text file in UTF-8 encoding.</source>
+        <translation>Файл не є текстовим файлом у кодуванні UTF-8.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="172"/>
+        <source>Replace report?</source>
+        <translation>Замінити звіт?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="172"/>
+        <source>Replace the written report with content of the file?</source>
+        <translation>Замінити написаний звіт вмістом файлу?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="197"/>
+        <source>Cloud transfer failed</source>
+        <translation>Помилка хмарного перенесення</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="197"/>
+        <source>Failed to submit report to Cloud.</source>
+        <translation>Не вдалося надіслати звіт до хмари.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_report_submit_dialog.cpp" line="205"/>
+        <source>Report submitted</source>
+        <translation>Звіт надіслано</translation>
+    </message>
+</context>
+<context>
+    <name>CloudReportsDialog</name>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="71"/>
+        <source>Cloud reports</source>
+        <translation>Звіти в хмарі</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="81"/>
+        <source>From</source>
+        <translation>Від</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="88"/>
+        <source>To</source>
+        <translation>До</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="95"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="376"/>
+        <source>Type</source>
+        <translation>Тип</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="97"/>
+        <source>All types</source>
+        <translation>Усі типи</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="104"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="377"/>
+        <source>User</source>
+        <translation>Користувач</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="106"/>
+        <source>All users</source>
+        <translation>Усі користувачі</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="110"/>
+        <source>Limit</source>
+        <translation>Ліміт</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="139"/>
+        <source>Refresh</source>
+        <translation>Оновити</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="144"/>
+        <source>View</source>
+        <translation>Переглянути</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="147"/>
+        <source>Download</source>
+        <translation>Завантажити</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="150"/>
+        <source>Remove</source>
+        <translation>Видалити</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="153"/>
+        <source>Close</source>
+        <translation>Закрити</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="183"/>
+        <source>Loading list of reports from Cloud...</source>
+        <translation>Завантаження списку звітів із хмари...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="191"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="216"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="246"/>
+        <source>Cloud transfer failed</source>
+        <translation>Помилка хмарного перенесення</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="191"/>
+        <source>Failed to request list of reports from Cloud.</source>
+        <translation>Не вдалося запитати список звітів із хмари.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="201"/>
+        <source>Downloading reports from Cloud...</source>
+        <translation>Завантаження звітів із хмари...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="216"/>
+        <source>Failed to request report download from Cloud.</source>
+        <translation>Не вдалося запитати завантаження звітів із хмари.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="231"/>
+        <source>Removing reports from Cloud...</source>
+        <translation>Видалення звітів із хмари...</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="246"/>
+        <source>Failed to request report removal from Cloud.</source>
+        <translation>Не вдалося запитати видалення звітів із хмари.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="301"/>
+        <source>Report from %1 received %2</source>
+        <translation>Звіт від %1, отримано %2</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="304"/>
+        <source>Report</source>
+        <translation>Звіт</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="342"/>
+        <source>Saved reports: %1 of %2</source>
+        <translation>Збережено звітів: %1 з %2</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="347"/>
+        <source>Failed to save reports</source>
+        <translation>Не вдалося зберегти звіти</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="348"/>
+        <source>Failed to write files:</source>
+        <translation>Не вдалося записати файли:</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="353"/>
+        <source>Reports are missing</source>
+        <translation>Бракує звітів</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="354"/>
+        <source>Cloud did not return all selected reports. Refresh the list or select fewer reports at once.</source>
+        <translation>Хмара повернула не всі вибрані звіти. Оновіть список або виберіть менше звітів за раз.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="375"/>
+        <source>Received</source>
+        <translation>Отримано</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="378"/>
+        <source>Address</source>
+        <translation>Адреса</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="379"/>
+        <source>Size</source>
+        <translation>Розмір</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="380"/>
+        <source>Comment</source>
+        <translation>Коментар</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="381"/>
+        <source>ID</source>
+        <translation>ID</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="390"/>
+        <source>User report</source>
+        <translation>Звіт користувача</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="391"/>
+        <source>Crash report</source>
+        <translation>Звіт про збій</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="392"/>
+        <source>Usage report</source>
+        <translation>Звіт про використання</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="393"/>
+        <source>Unknown</source>
+        <translation>Невідомий</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="446"/>
+        <source>Save report</source>
+        <translation>Зберегти звіт</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="448"/>
+        <source>Text files</source>
+        <translation>Текстові файли</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="452"/>
+        <source>Save reports to folder</source>
+        <translation>Зберегти звіти до теки</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="474"/>
+        <source>Are you sure you want to remove selected reports from Cloud? Removed reports cannot be restored.</source>
+        <translation>Справді видалити вибрані звіти з хмари? Видалені звіти неможливо відновити.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="475"/>
+        <location filename="../src/cloud_reports_dialog.cpp" line="543"/>
+        <source>Number of reports: %1</source>
+        <translation>Кількість звітів: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="486"/>
+        <source>Remove reports?</source>
+        <translation>Видалити звіти?</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="546"/>
+        <source>More reports match the filter. Narrow the filter or increase the limit.</source>
+        <translation>Фільтру відповідає більше звітів. Звузьте фільтр або збільште ліміт.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="576"/>
+        <source>Report not found</source>
+        <translation>Звіт не знайдено</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="576"/>
+        <source>The report is no longer stored in Cloud.</source>
+        <translation>Звіт більше не зберігається в хмарі.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="600"/>
+        <source>Removed reports: %1 of %2</source>
+        <translation>Видалено звітів: %1 з %2</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="606"/>
+        <source>Reports were not removed</source>
+        <translation>Звіти не видалено</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="607"/>
+        <source>Cloud did not remove all selected reports. Refresh the list to see which reports are still stored.</source>
+        <translation>Хмара видалила не всі вибрані звіти. Оновіть список, щоб побачити, які звіти ще збережено.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="621"/>
+        <source>List of reports could not be loaded from Cloud.</source>
+        <translation>Не вдалося завантажити список звітів із хмари.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="624"/>
+        <source>Removal of reports was not confirmed by Cloud. Refresh the list to see which reports are still stored.</source>
+        <translation>Хмара не підтвердила видалення звітів. Оновіть список, щоб побачити, які звіти ще збережено.</translation>
+    </message>
+    <message>
+        <location filename="../src/cloud_reports_dialog.cpp" line="627"/>
+        <source>Reports could not be downloaded from Cloud.</source>
+        <translation>Не вдалося завантажити звіти з хмари.</translation>
+    </message>
+</context>
+<context>
     <name>CloudSessionComboBox</name>
     <message>
         <location filename="../src/cloud_session_combo_box.cpp" line="14"/>
@@ -1069,62 +1479,62 @@
     </message>
     <message>
         <location filename="../src/main_window.cpp" line="200"/>
-        <location filename="../src/main_window.cpp" line="350"/>
-        <location filename="../src/main_window.cpp" line="377"/>
+        <location filename="../src/main_window.cpp" line="354"/>
+        <location filename="../src/main_window.cpp" line="383"/>
         <source>Application</source>
         <translation>Програма</translation>
     </message>
     <message>
         <location filename="../src/main_window.cpp" line="202"/>
-        <location filename="../src/main_window.cpp" line="379"/>
+        <location filename="../src/main_window.cpp" line="385"/>
         <source>Folders</source>
         <translation>Теки</translation>
     </message>
     <message>
         <location filename="../src/main_window.cpp" line="224"/>
-        <location filename="../src/main_window.cpp" line="360"/>
-        <location filename="../src/main_window.cpp" line="362"/>
+        <location filename="../src/main_window.cpp" line="364"/>
+        <location filename="../src/main_window.cpp" line="366"/>
         <source>Session</source>
         <translation>Сеанс</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="236"/>
-        <location filename="../src/main_window.cpp" line="355"/>
+        <location filename="../src/main_window.cpp" line="238"/>
+        <location filename="../src/main_window.cpp" line="359"/>
         <source>Help</source>
         <translation>Довідка</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="285"/>
+        <location filename="../src/main_window.cpp" line="287"/>
         <source>Session toolbar</source>
         <translation>Панель інструментів сеансу</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="292"/>
+        <location filename="../src/main_window.cpp" line="296"/>
         <source>Application toolbar</source>
         <translation>Панель інструментів програми</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="363"/>
+        <location filename="../src/main_window.cpp" line="367"/>
         <source>Manager</source>
         <translation>Менеджер</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="370"/>
+        <location filename="../src/main_window.cpp" line="376"/>
         <source>Select active session</source>
         <translation>Вибрати активний сеанс</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="386"/>
+        <location filename="../src/main_window.cpp" line="392"/>
         <source>Software</source>
         <translation>Програмне забезпечення</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="387"/>
+        <location filename="../src/main_window.cpp" line="393"/>
         <source>Update</source>
         <translation>Оновити</translation>
     </message>
     <message>
-        <location filename="../src/main_window.cpp" line="399"/>
+        <location filename="../src/main_window.cpp" line="405"/>
         <source>No session</source>
         <translation>Немає сеансу</translation>
     </message>
@@ -1132,32 +1542,32 @@
 <context>
     <name>QObject</name>
     <message>
-        <location filename="../src/action.cpp" line="34"/>
+        <location filename="../src/action.cpp" line="36"/>
         <source>Application</source>
         <translation>Програма</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="35"/>
+        <location filename="../src/action.cpp" line="37"/>
         <source>Session</source>
         <translation>Сеанс</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="36"/>
+        <location filename="../src/action.cpp" line="38"/>
         <source>View</source>
         <translation>Переглянути</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="37"/>
+        <location filename="../src/action.cpp" line="39"/>
         <source>Edit</source>
         <translation>Редагувати</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="38"/>
+        <location filename="../src/action.cpp" line="40"/>
         <source>Debug</source>
         <translation>Налагодження</translation>
     </message>
     <message>
-        <location filename="../src/action.cpp" line="39"/>
+        <location filename="../src/action.cpp" line="41"/>
         <source>Cloud</source>
         <translation>Хмара</translation>
     </message>

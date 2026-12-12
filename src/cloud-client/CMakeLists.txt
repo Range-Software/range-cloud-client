@@ -11,6 +11,8 @@ qt_add_executable(cloud-client
     src/cloud_groups_tree.cpp
     src/cloud_processes_tree.cpp
     src/cloud_process_execute_dialog.cpp
+    src/cloud_report_submit_dialog.cpp
+    src/cloud_reports_dialog.cpp
     src/cloud_session_combo_box.cpp
     src/cloud_session_list_widget.cpp
     src/cloud_session_manager_dialog.cpp
@@ -35,6 +37,8 @@ qt_add_executable(cloud-client
     src/cloud_groups_tree.h
     src/cloud_processes_tree.h
     src/cloud_process_execute_dialog.h
+    src/cloud_report_submit_dialog.h
+    src/cloud_reports_dialog.h
     src/cloud_session_combo_box.h
     src/cloud_session_list_widget.h
     src/cloud_session_manager_dialog.h
@@ -172,6 +176,8 @@ cloud_client_add_icon_resources(icons-cloud "/icons/cloud"
 
 cloud_client_add_icon_resources(icons-session "/icons/session"
         pixmaps/range-ip_filter.svg
+        pixmaps/range-report_submit.svg
+        pixmaps/range-reports.svg
         pixmaps/range-session_manager.svg
         pixmaps/range-statistics.svg
 )
