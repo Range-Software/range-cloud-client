@@ -10,7 +10,11 @@
 - New **Session > Submit report** submits a report with an optional comment to
   the Cloud (action `report-submit`, formerly `submit-report`). The report is
   written in the window or loaded from a text file
-- Help pages of both actions in English and Slovak
+- New **Session > Actions and processes** shows the Cloud actions and processes
+  in their own window, moved out of the **Users** tab, which now holds only
+  users and user groups. Users and groups offered as owners of a process are
+  now read from the Cloud, so the owner of a process can be changed as well
+- Help pages of these actions in English and Slovak
 
 ### Upgrade notes
 

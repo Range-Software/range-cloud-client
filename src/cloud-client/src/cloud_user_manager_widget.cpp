@@ -3,8 +3,6 @@
 #include <QGroupBox>
 
 #include "cloud_user_manager_widget.h"
-#include "cloud_actions_tree.h"
-#include "cloud_processes_tree.h"
 #include "cloud_users_tree.h"
 #include "cloud_groups_tree.h"
 
@@ -17,28 +15,6 @@ CloudUserManagerWidget::CloudUserManagerWidget(QWidget *parent)
     QSplitter *verticalSplitter = new QSplitter(Qt::Horizontal);
     verticalSplitter->setChildrenCollapsible(false);
     mainLayout->addWidget(verticalSplitter);
-
-    // Actions
-
-    QGroupBox *actionsWidget = new QGroupBox(tr("Actions"));
-    verticalSplitter->addWidget(actionsWidget);
-
-    QVBoxLayout *actionsLayout = new QVBoxLayout;
-    actionsWidget->setLayout(actionsLayout);
-
-    CloudActionsTree *actionsTree = new CloudActionsTree;
-    actionsLayout->addWidget(actionsTree);
-
-    // Processes
-
-    QGroupBox *processesWidget = new QGroupBox(tr("Processes"));
-    verticalSplitter->addWidget(processesWidget);
-
-    QVBoxLayout *processesLayout = new QVBoxLayout;
-    processesWidget->setLayout(processesLayout);
-
-    CloudProcessesTree *processesTree = new CloudProcessesTree;
-    processesLayout->addWidget(processesTree);
 
     // Users
 
@@ -62,7 +38,5 @@ CloudUserManagerWidget::CloudUserManagerWidget(QWidget *parent)
     CloudGroupsTree *groupsTree = new CloudGroupsTree;
     groupsLayout->addWidget(groupsTree);
 
-    QObject::connect(usersTree,&CloudUsersTree::userListChanged,actionsTree,&CloudActionsTree::onUserListChanged);
-    QObject::connect(groupsTree,&CloudGroupsTree::groupListChanged,actionsTree,&CloudActionsTree::onGroupListChanged);
     QObject::connect(groupsTree,&CloudGroupsTree::groupListChanged,usersTree,&CloudUsersTree::onGroupListChanged);
 }

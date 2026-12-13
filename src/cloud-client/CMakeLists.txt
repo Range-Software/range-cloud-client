@@ -2,6 +2,7 @@ qt_add_executable(cloud-client
     src/action.cpp
     src/application.cpp
     src/central_widget.cpp
+    src/cloud_actions_processes_dialog.cpp
     src/cloud_actions_tree.cpp
     src/cloud_auth_token_manager_dialog.cpp
     src/cloud_auth_token_manager_widget.cpp
@@ -28,6 +29,7 @@ qt_add_executable(cloud-client
     src/action.h
     src/application.h
     src/central_widget.h
+    src/cloud_actions_processes_dialog.h
     src/cloud_actions_tree.h
     src/cloud_auth_token_manager_dialog.h
     src/cloud_auth_token_manager_widget.h
@@ -175,6 +177,7 @@ cloud_client_add_icon_resources(icons-cloud "/icons/cloud"
 )
 
 cloud_client_add_icon_resources(icons-session "/icons/session"
+        pixmaps/range-actions_processes.svg
         pixmaps/range-ip_filter.svg
         pixmaps/range-report_submit.svg
         pixmaps/range-reports.svg

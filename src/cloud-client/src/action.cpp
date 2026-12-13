@@ -18,6 +18,7 @@
 #include "application.h"
 #include "action.h"
 #include "cloud_ip_filter_dialog.h"
+#include "cloud_actions_processes_dialog.h"
 #include "cloud_report_submit_dialog.h"
 #include "cloud_reports_dialog.h"
 #include "cloud_session_manager_dialog.h"
@@ -67,6 +68,7 @@ QString Action::getName(Type type)
         case ACTION_CLOUD_IP_FILTER:           return "cloud-ip_filter";
         case ACTION_CLOUD_REPORTS:             return "cloud-reports";
         case ACTION_CLOUD_REPORT_SUBMIT:       return "cloud-report_submit";
+        case ACTION_CLOUD_ACTIONS_PROCESSES:   return "cloud-actions_processes";
         default: return QString();
     }
 }
@@ -112,6 +114,7 @@ QList<RAction::Definition> Action::generateActionDefinitionList()
     Action::regDef(actionDef, ACTION_GROUP_SESSION, ACTION_CLOUD_IP_FILTER, tr("IP filter"), "", "", ":/icons/session/pixmaps/range-ip_filter.svg", static_cast<PointerToMemberTrigger>(&Action::onCloudIpFilter));
     Action::regDef(actionDef, ACTION_GROUP_SESSION, ACTION_CLOUD_REPORTS, tr("Reports"), tr("List, download and remove reports stored in Cloud."), "", ":/icons/session/pixmaps/range-reports.svg", static_cast<PointerToMemberTrigger>(&Action::onCloudReports));
     Action::regDef(actionDef, ACTION_GROUP_SESSION, ACTION_CLOUD_REPORT_SUBMIT, tr("Submit report"), tr("Submit a report to Cloud."), "", ":/icons/session/pixmaps/range-report_submit.svg", static_cast<PointerToMemberTrigger>(&Action::onCloudReportSubmit));
+    Action::regDef(actionDef, ACTION_GROUP_SESSION, ACTION_CLOUD_ACTIONS_PROCESSES, tr("Actions and processes"), tr("Manage access rights to Cloud actions and processes and execute processes."), "", ":/icons/session/pixmaps/range-actions_processes.svg", static_cast<PointerToMemberTrigger>(&Action::onCloudActionsProcesses));
 
     return actionDef;
 }
@@ -339,6 +342,14 @@ void Action::onCloudReportSubmit()
 {
     R_LOG_TRACE_IN;
     CloudReportSubmitDialog dialog(Application::instance()->getMainWindow());
+    dialog.exec();
+    R_LOG_TRACE_OUT;
+}
+
+void Action::onCloudActionsProcesses()
+{
+    R_LOG_TRACE_IN;
+    CloudActionsProcessesDialog dialog(Application::instance()->getMainWindow());
     dialog.exec();
     R_LOG_TRACE_OUT;
 }
